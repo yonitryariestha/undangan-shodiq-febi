@@ -233,9 +233,12 @@ svg.ico{width:16px;height:16px;flex:none}
 /* ===== AMPLOP ===== */
 .env{position:relative;width:min(290px,82vw);height:180px;margin:120px auto 0;cursor:pointer;perspective:900px;-webkit-tap-highlight-color:transparent}
 .env .back{position:absolute;inset:0;border-radius:10px;background:linear-gradient(160deg,#F3E7DC,#E2CDB9)}
-.env .letter{position:absolute;left:8%;right:8%;top:10px;height:160px;border-radius:8px;background:#fff;color:var(--ink);text-align:center;padding-top:22px;opacity:0;border:1px solid var(--emas);transition:transform 1s cubic-bezier(.3,1.2,.4,1) .45s,opacity .3s .35s;z-index:1}
+.env .letter{position:absolute;left:8%;right:8%;top:10px;height:160px;border-radius:8px;background:#fff;color:var(--ink);text-align:center;padding:16px 12px 0;opacity:0;border:1px solid var(--emas);transition:transform 1s cubic-bezier(.3,1.2,.4,1) .45s,opacity .3s .35s;z-index:1}
 .env .letter .script{font-size:30px;color:var(--marun)}
 .env .letter small{display:block;font:500 10px var(--sans);letter-spacing:.3em;color:var(--emas)}
+.env .letter p.m{font:italic 500 14px/1.35 var(--serif);color:var(--ink);margin-top:4px}
+.env-msg{max-width:320px;margin:16px auto 0;text-align:center;font:italic 500 16px/1.5 var(--serif);color:#F3DFA6;max-height:0;opacity:0;overflow:hidden;transition:max-height .8s ease .9s,opacity .8s ease .9s}
+.env.open + .hint + .env-msg{max-height:200px;opacity:1}
 .env .front{position:absolute;inset:0;border-radius:10px;z-index:2;background:linear-gradient(160deg,#FFF9F2,#EEDCCB);clip-path:polygon(0 30%,50% 64%,100% 30%,100% 100%,0 100%)}
 .env .flap{position:absolute;left:0;right:0;top:0;height:64%;z-index:3;background:linear-gradient(180deg,#FBF1E7,#E9D5C2);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:50% 0;transition:transform .8s ease,z-index 0s .4s}
 .env .wax{position:absolute;left:50%;top:52%;width:54px;height:54px;margin-left:-27px;border-radius:50%;z-index:4;background:radial-gradient(circle at 35% 30%,#B8473F,#7A1F23 60%,#4A1215);display:flex;align-items:center;justify-content:center;color:#F3DFA6;font:400 17px var(--disp);box-shadow:0 4px 10px rgba(0,0,0,.4);transition:opacity .4s,transform .4s}
@@ -245,11 +248,9 @@ svg.ico{width:16px;height:16px;flex:none}
 .hint{display:flex;align-items:center;justify-content:center;gap:6px;font-size:11px;letter-spacing:.2em;color:var(--emas-m);margin-top:14px}
 .hint i{width:6px;height:6px;border-radius:50%;background:currentColor;animation:ping 1.4s infinite}
 @keyframes ping{0%{box-shadow:0 0 0 0 rgba(235,212,155,.7)}100%{box-shadow:0 0 0 10px rgba(235,212,155,0)}}
-.gifts{max-height:0;overflow:hidden;transition:max-height 1s ease}
-.gifts.show{max-height:700px}
-.bank{margin:16px auto 0;max-width:320px;border-radius:16px;padding:18px 20px;background:#fff;color:var(--ink);position:relative;overflow:hidden;overflow:clip;box-shadow:0 12px 26px rgba(0,0,0,.25);opacity:0;transform:translateY(20px);transition:opacity .6s,transform .6s}
-.gifts.show .bank{opacity:1;transform:none}
-.gifts.show .bank:nth-child(2){transition-delay:.2s}
+.gifts{margin-top:26px}
+.gifts .gl{text-align:center;font-size:11px;letter-spacing:.3em;color:var(--emas-m);text-transform:uppercase}
+.bank{margin:14px auto 0;max-width:320px;border-radius:16px;padding:18px 20px;background:#fff;color:var(--ink);position:relative;overflow:hidden;overflow:clip;box-shadow:0 12px 26px rgba(0,0,0,.25)}
 .bank::after{content:"";position:absolute;right:-26px;top:-26px;width:110px;height:110px;border-radius:50%;border:14px solid rgba(122,31,35,.06)}
 .bank .bn{font:500 11.5px var(--sans);letter-spacing:.24em;color:var(--marun)}
 .bank .no{font:400 26px var(--disp);letter-spacing:.06em;margin-top:8px;user-select:all;-webkit-user-select:all}
@@ -490,11 +491,12 @@ footer{background:#2A0B0D;color:#B49A88;text-align:center;font-size:11px;letter-
     <p class="lead rv d1">Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Dan jika memberi adalah ungkapan tanda kasih, Anda dapat memberi kado secara cashless.</p>
     <div class="env rv-z" id="env" role="button" tabindex="0" aria-label="Buka amplop">
       <div class="back"></div>
-      <div class="letter"><small>UNTUK</small><p class="script">Shodiq &amp; Febi</p><small>TERIMA KASIH</small></div>
+      <div class="letter"><p class="script">Terima Kasih</p><p class="m">atas doa &amp; tanda kasih Anda</p></div>
       <div class="front"></div><div class="flap"></div><div class="wax">S&amp;F</div>
     </div>
     <p class="hint" id="envHint"><i></i>KETUK AMPLOP</p>
-    <div class="gifts" id="gifts"></div>
+    <p class="env-msg">Jazakumullahu khairan. Semoga Allah membalas setiap doa dan kebaikan Bapak/Ibu/Saudara/i dengan keberkahan yang berlipat.</p>
+    <div class="gifts" id="gifts"><p class="gl rv">Tanda kasih dapat dikirim ke</p></div>
     <template id="bankTpl"><div class="bank"><div class="bn bk-name"></div><div class="no bk-num"></div><div class="an">a.n. <span class="bk-holder"></span></div><button class="btn bk-copy" type="button"><svg class="ico"><use href="#i-copy"/></svg>Salin Nomor</button></div></template>
   </section>
 
@@ -681,14 +683,14 @@ function lbShow(i){lbI=(i+LB.length)%LB.length;const im=$("lbImg");im.style.opac
 
 /* ================= AMPLOP ================= */
 (function(){const env=$("env");
-  CONFIG.banks.forEach(bk=>{const acc=String(bk.number).replace(/\D/g,"");const t=$("bankTpl").content.cloneNode(true);t.querySelector(".bk-name").textContent=bk.name.toUpperCase();
+  CONFIG.banks.forEach(bk=>{const acc=String(bk.number).replace(/\D/g,"");const t=$("bankTpl").content.cloneNode(true);const card=t.querySelector(".bank");card.classList.add("rv");io.observe(card);t.querySelector(".bk-name").textContent=bk.name.toUpperCase();
     const n=t.querySelector(".bk-num");n.textContent=acc.replace(/(\d{4})(?=\d)/g,"$1 ");t.querySelector(".bk-holder").textContent=bk.holder;
     t.querySelector(".bk-copy").addEventListener("click",e=>{const r=e.currentTarget.getBoundingClientRect();
       const ok=()=>{toast("Nomor rekening disalin");confetti(r.left+r.width/2,r.top,16);};
       if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(acc).then(ok).catch(()=>sel(n));else sel(n);});
     $("gifts").appendChild(t);});
   function sel(el){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);toast("Tekan lama nomor untuk menyalin");}
-  const open=()=>{if(env.classList.contains("open"))return;env.classList.add("open");$("envHint").style.visibility="hidden";setTimeout(()=>$("gifts").classList.add("show"),900);const r=env.getBoundingClientRect();setTimeout(()=>confetti(r.left+r.width/2,r.top+30,24),700);};
+  const open=()=>{if(env.classList.contains("open"))return;env.classList.add("open");$("envHint").style.visibility="hidden";const r=env.getBoundingClientRect();setTimeout(()=>confetti(r.left+r.width/2,r.top+30,24),700);};
   env.addEventListener("click",open);env.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open();}});})();
 
 /* ================= UCAPAN + KEHADIRAN ================= */
