@@ -9,7 +9,7 @@
 <style>
 :root{--ivory:#FBF7F1;--blush:#F4E9E2;--marun:#7A1F23;--marun-d:#4A1215;--emas:#C9A24E;--ink:#3A2A24;--muted:#8C786C;--hijau:#3F8F5A;--wa:#1FA855}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--ivory);color:var(--ink);font:400 15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:40px}
+body{background:var(--ivory);color:var(--ink);font:400 15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:90px}
 header{background:linear-gradient(135deg,var(--marun-d),var(--marun));color:#fff;padding:22px 16px 18px}
 header h1{font:600 21px/1.2 Georgia,serif;letter-spacing:.01em}
 header p{font-size:13px;color:#EAD7C9;margin-top:4px}
@@ -44,7 +44,8 @@ h2 small{font:400 12px system-ui,sans-serif;color:var(--muted)}
 .ck input{width:22px;height:22px;accent-color:var(--hijau)}
 .t .lk{font-size:11.5px;color:var(--muted);word-break:break-all;margin-top:6px}
 .t .acts{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
-.toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,20px);background:var(--marun-d);color:#fff;padding:9px 16px;border-radius:10px;font-size:13px;opacity:0;transition:.25s;pointer-events:none;z-index:9}
+.fab{position:fixed;right:14px;bottom:16px;z-index:8;box-shadow:0 8px 20px rgba(74,18,21,.35);width:56px;height:56px;padding:0;justify-content:center;font-size:28px;font-weight:400;border-radius:50%}
+.toast{position:fixed;left:50%;bottom:86px;transform:translate(-50%,20px);background:var(--marun-d);color:#fff;padding:9px 16px;border-radius:10px;font-size:13px;opacity:0;transition:.25s;pointer-events:none;z-index:9}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 .note{font-size:12.5px;color:var(--muted);margin-top:8px}
 .empty{color:var(--muted);text-align:center;padding:20px;font-style:italic}
@@ -76,14 +77,15 @@ h2 small{font:400 12px system-ui,sans-serif;color:var(--muted)}
     <div class="row2"><button class="btn g" id="resetTpl" type="button">Kembalikan teks awal</button></div>
   </details>
 
-  <details class="panel">
-    <summary>➕ Tambah tamu</summary>
-    <label class="l" for="addG">Kelompok</label>
-    <input type="text" id="addG" placeholder="mis. Keluarga, Kawan kantor">
-    <label class="l" for="addN">Nama tamu, satu nama per baris</label>
-    <textarea id="addN" style="min-height:110px" placeholder="Pak Budi&#10;Ibu Rina dan Keluarga"></textarea>
-    <div class="row2"><button class="btn m" id="addBtn" type="button">Tambahkan</button></div>
-  </details>
+  <div class="panel" id="addPanel">
+    <p style="font-weight:600;color:var(--marun)">➕ Tambah tamu yang kelupaan</p>
+    <label class="l" for="addSel">Masuk ke kelompok</label>
+    <select id="addSel"></select>
+    <input type="text" id="addG" placeholder="Nama kelompok baru, mis. Keluarga" style="display:none;margin-top:8px">
+    <label class="l" for="addN">Nama tamu (bisa lebih dari satu, satu nama per baris)</label>
+    <textarea id="addN" style="min-height:84px" placeholder="Budi&#10;Rina"></textarea>
+    <div class="row2"><button class="btn m" id="addBtn" type="button">＋ Tambahkan</button></div>
+  </div>
 
   <div class="sticky">
     <input type="search" id="q" placeholder="Cari nama…">
@@ -92,6 +94,7 @@ h2 small{font:400 12px system-ui,sans-serif;color:var(--muted)}
   <div id="list"></div>
   <p class="note">Tanda "Terkirim" dan perubahan nama tersimpan di HP/browser ini saja. Tombol <b>Kirim WA</b> membuka WhatsApp dengan pesan yang sudah terisi, lalu Anda tinggal memilih kontak penerima.</p>
 </div>
+<button class="btn m fab" id="fab" type="button" aria-label="Tambah tamu" title="Tambah tamu">＋</button>
 <div class="toast" id="toast"></div>
 
 <script>
@@ -128,7 +131,8 @@ Shodiq & Febi`;
 /* ---------- penyimpanan (aman bila tidak tersedia) ---------- */
 const KEY="sf-tamu-v1";let S={};
 try{S=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){S={}}
-S.done=S.done||{};S.names=S.names||{};S.extra=S.extra||[];
+S.done=S.done||{};S.names=S.names||{};S.added=S.added||[];
+if(S.extra){S.extra.forEach(([g,ns])=>ns.forEach(n=>S.added.push({id:"x"+Date.now().toString(36)+Math.random().toString(36).slice(2,6),g,raw:n})));delete S.extra;}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 
 /* ---------- rapikan nama ---------- */
@@ -138,9 +142,14 @@ const nameForLink=label=>label.replace(/\s+(aquarium|ap\s*2|\d)$/i,"").trim();
 
 let guests=[];
 function build(){
-  guests=[];const all=[...DATA,...S.extra];
-  all.forEach(([g,names])=>names.forEach((raw,i)=>{const label=clean(raw);if(!label)return;
+  guests=[];
+  DATA.forEach(([g,names])=>names.forEach((raw,i)=>{const label=clean(raw);if(!label)return;
     const id=g+"|"+label+"|"+i;guests.push({id,g,label,name:S.names[id]??nameForLink(label)});}));
+  S.added.forEach(a=>{const label=clean(a.raw);if(!label)return;guests.push({id:a.id,g:a.g,label,added:true,name:S.names[a.id]??nameForLink(label)});});
+  const sel=document.getElementById("addSel"),cur=sel.value;sel.textContent="";
+  [...new Set(guests.map(t=>t.g))].forEach(g=>{const o=document.createElement("option");o.value=o.textContent=g;sel.appendChild(o);});
+  const o=document.createElement("option");o.value="__baru";o.textContent="➕ Kelompok baru…";sel.appendChild(o);
+  if(cur)sel.value=cur;
 }
 const ver=document.getElementById("ver"),tpl=document.getElementById("tpl"),suf=document.getElementById("suf");
 ver.value=S.ver||"v5";tpl.value=S.tpl||TPL_DEFAULT;suf.value=S.suf??"dan Pasangan";
@@ -163,6 +172,7 @@ function render(){
     const box=document.createElement("div");box.className="g";
     items.forEach(t=>{const d=document.createElement("div");d.className="t"+(S.done[t.id]?" done":"");
       d.innerHTML=`<div class="top"><div class="nm"><b></b><small>Nama (otomatis ditambah “dan Pasangan”):</small><input type="text"></div><label class="ck"><input type="checkbox">Terkirim</label></div><div class="lk"></div><div class="acts"><a class="btn wa" target="_blank" rel="noopener">Kirim WA</a><button class="btn g cm" type="button">Salin pesan</button><button class="btn g cl" type="button">Salin link</button></div>`;
+      if(t.added){const x=document.createElement("button");x.type="button";x.className="btn g";x.textContent="Hapus";x.style.color="#C0443C";x.onclick=()=>{if(x.dataset.k){S.added=S.added.filter(a=>a.id!==t.id);delete S.done[t.id];delete S.names[t.id];save();build();render();toast(t.label+" dihapus");}else{x.dataset.k=1;x.textContent="Yakin hapus?";setTimeout(()=>{x.dataset.k="";x.textContent="Hapus";},3000);}};d.querySelector(".acts").appendChild(x);const tag=document.createElement("small");tag.textContent=" · tambahan";tag.style.color="var(--emas)";d.querySelector("b").after(tag);}
       d.querySelector("b").textContent=t.label;
       const inp=d.querySelector(".nm input"),lk=d.querySelector(".lk"),wa=d.querySelector(".wa"),ck=d.querySelector(".ck input");
       const upd=()=>{lk.textContent=linkOf(t.name);wa.href="https://wa.me/?text="+encodeURIComponent(msgOf(t));};
@@ -189,8 +199,15 @@ ver.onchange=()=>{S.ver=ver.value;save();render();};
 suf.oninput=()=>{S.suf=suf.value;save();clearTimeout(suf._h);suf._h=setTimeout(render,400);};
 tpl.oninput=()=>{S.tpl=tpl.value;save();clearTimeout(tpl._h);tpl._h=setTimeout(render,400);};
 document.getElementById("resetTpl").onclick=()=>{tpl.value=TPL_DEFAULT;delete S.tpl;save();render();toast("Teks pesan dikembalikan");};
-document.getElementById("addBtn").onclick=()=>{const g=document.getElementById("addG").value.trim()||"Tambahan";const names=document.getElementById("addN").value.split("\n").map(s=>s.trim()).filter(Boolean);
-  if(!names.length){toast("Tulis minimal satu nama");return;}S.extra.push([g,names]);save();build();render();document.getElementById("addN").value="";toast(names.length+" nama ditambahkan");};
+const addSel=document.getElementById("addSel"),addG=document.getElementById("addG");
+addSel.onchange=()=>{addG.style.display=addSel.value==="__baru"?"block":"none";if(addSel.value==="__baru")addG.focus();};
+document.getElementById("addBtn").onclick=()=>{let g=addSel.value==="__baru"?(addG.value.trim()||"Tambahan"):addSel.value;
+  const names=document.getElementById("addN").value.split("\n").map(s=>s.trim()).filter(Boolean);
+  if(!names.length){toast("Tulis minimal satu nama");return;}
+  names.forEach(n=>S.added.push({id:"x"+Date.now().toString(36)+Math.random().toString(36).slice(2,6),g,raw:n}));save();
+  document.getElementById("addN").value="";addG.value="";addG.style.display="none";filter="Semua";document.getElementById("q").value="";build();addSel.value=g;render();
+  toast(names.length+" nama ditambahkan ke "+g);};
+document.getElementById("fab").onclick=()=>{document.getElementById("addPanel").scrollIntoView({behavior:"smooth",block:"center"});setTimeout(()=>document.getElementById("addN").focus(),500);};
 build();render();
 </script>
 </body>
