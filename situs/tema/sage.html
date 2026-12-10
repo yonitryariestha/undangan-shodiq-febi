@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fajar & Salsa · Tema Daun Sage</title><meta name="robots" content="noindex"><meta name="theme-color" content="#8A9A82">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="core.css">
+<style>
+:root{--page:#3f4a3b;--bg:#F4F1EA;--ink:#3d463a;--muted:#8a9184;--acc:#6F8068;--card:#fff;--line:#dfe2d6;--f-disp:"Playfair Display",serif;--f-body:"Jost",sans-serif;--sage:#8A9A82;--dark:#4E5B48;--gold:#C2A66B;
+ --a-hijab:#f3efe6;--a-hijab2:#dcd6c6;--a-dress:#fbf9f4;--a-suit:#4E5B48;--a-suit2:#3f4a3b;--a-peci:#333b30;--a-flower:#e6c9b5;--a-leaf:#8A9A82;--a-gold:#C2A66B;--ph:linear-gradient(180deg,#dfe5d8,#c3cdb9)}
+h1,h2,h3{font-family:var(--f-disp);font-weight:400}
+.k{font:400 10.5px var(--f-body);letter-spacing:.4em;text-transform:uppercase}
+.cover .in{background:var(--sage);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px;transition:opacity .9s ease .3s}
+.opening .cover .in{opacity:0}.opening .wreath{transform:scale(4) rotate(40deg);transition:transform 1.2s ease-in}
+.wreath{width:250px;height:250px;position:relative;margin-bottom:24px}
+.wreath svg{width:100%;height:100%;overflow:visible}
+.wreath path,.wreath circle{fill:none;stroke:#fff;stroke-width:1.4;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.wreath b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:italic 400 58px var(--f-disp);animation:fade 1.4s ease 1.2s both}
+.wreath b i{font-size:.5em;margin:0 8px;opacity:.8}
+@keyframes fade{from{opacity:0}}
+.cover .g{font:italic 400 24px var(--f-disp);margin:4px 0 20px}
+.cover .btn{background:#fff;color:var(--dark)}
+.vine{position:absolute;left:2px;top:0;width:34px;height:100%;pointer-events:none;z-index:1;overflow:visible}
+.vine path{fill:none;stroke:var(--sage);stroke-width:1.5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--sp,0)*1.08);opacity:.75}
+.pad{padding-left:42px}
+.arch{width:78%;aspect-ratio:3/4;margin:26px auto 0;border-radius:999px 999px 14px 14px;border:6px solid #fff;box-shadow:0 0 0 1px var(--sage),0 20px 40px rgba(78,91,72,.2)}
+.sprig{width:90px;color:var(--sage);margin:0 auto}
+.sprig path{fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round}
+.names{font:italic 400 46px/1.1 var(--f-disp);color:var(--dark);margin-top:22px}.names i{color:var(--gold);font-size:.6em;display:block;margin:2px 0}
+.lead{max-width:320px;margin:14px auto 0;color:#6b7366}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.duo .ph{aspect-ratio:3/4;border-radius:999px 999px 12px 12px;border:5px solid #fff;box-shadow:0 0 0 1px var(--sage)}
+.duo h3{font:italic 400 24px var(--f-disp);color:var(--dark);margin-top:12px}.duo p{font-size:12.5px;color:var(--muted);line-height:1.5}
+.green{background:var(--dark);color:#eef0e8}.green .k{color:#c9d2c1}
+.card{background:#fff;color:var(--ink);border-radius:18px;padding:24px 20px;margin-top:16px;text-align:center;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.card h3{font:italic 400 28px var(--f-disp);color:var(--dark)}.card .t{font:500 13px var(--f-body);letter-spacing:.2em;color:var(--gold);margin:4px 0 8px}.card p{font-size:14px;color:#6b7366}
+.cd{margin-top:36px}.cd b{font:italic 400 36px var(--f-disp)}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.gal .ph{aspect-ratio:3/4;border-radius:12px}.gal .ph:nth-child(1){border-radius:120px 120px 12px 12px}.gal .ph:nth-child(4){border-radius:12px 12px 120px 120px}
+.t2{font:italic 400 34px var(--f-disp);color:var(--dark);margin-top:6px}.green .t2{color:#fff}
+</style></head>
+<body class="locked">
+<div class="cover"><div class="in">
+ <div class="wreath"><svg viewBox="-125 -125 250 250" id="wr"><circle r="96" pathLength="1"/></svg><b>F<i>&amp;</i>S</b></div>
+ <p class="k">Kepada Yth.</p><p class="g guest">Tamu Undangan</p>
+ <button class="btn" type="button" data-open>Buka Undangan</button>
+</div></div>
+<div class="app">
+ <svg class="vine" id="vine" preserveAspectRatio="none"><path pathLength="1"/></svg>
+ <canvas class="fx" id="fx" style="height:100vh"></canvas>
+ <section class="pad c">
+  <p class="k rv" style="color:var(--acc)">The Wedding of</p>
+  <div class="ph arch rv" data-rv="z" data-lb><svg><use href="#c-pair"/></svg></div>
+  <h2 class="names rv">Fajar<i>&amp;</i>Salsa</h2>
+  <p class="k rv" style="margin-top:14px;color:var(--gold)">Ahad · 18 Juli 2027</p>
+ </section>
+ <section class="pad c" style="padding-top:10px">
+  <svg class="sprig rv" viewBox="0 0 90 40"><path d="M2 30q43-24 86 0M24 20q-2-10 6-14 4 8-6 14M45 15q0-10 8-13 2 9-8 13M66 20q2-10-6-14-4 8 6 14"/></svg>
+  <p class="ar rv" style="font-size:20px;color:var(--dark)">السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ</p>
+  <p class="lead rv">Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami.</p>
+  <div class="duo">
+   <div class="rv" data-rv="l"><div class="ph" data-lb><svg><use href="#c-groom"/></svg></div><h3>Fajar Nugraha</h3><p>Putra Bapak Rahmat<br>&amp; Ibu Sulastri</p></div>
+   <div class="rv d2" data-rv="r"><div class="ph" data-lb><svg><use href="#c-bride"/></svg></div><h3>Salsabila Putri</h3><p>Putri Bapak Anwar<br>&amp; Ibu Fitri</p></div>
+  </div>
+ </section>
+ <section class="pad c green">
+  <p class="k rv">Save the Date</p><h2 class="t2 rv">Rangkaian Acara</h2>
+  <div class="card rv" data-rv="f"><h3>Akad Nikah</h3><p class="t">08.00 WITA</p><p>Ahad, 18 Juli 2027<br>Masjid Agung Contoh, Jl. Kenanga No. 5</p></div>
+  <div class="card rv" data-rv="f"><h3>Resepsi</h3><p class="t">10.00 WITA – SELESAI</p><p>Ahad, 18 Juli 2027<br>Gedung Serbaguna Contoh, Jl. Kenanga No. 12</p><p style="margin-top:14px"><a class="btn sm" data-map>Lihat Lokasi</a> <a class="btn ghost sm" data-cal>Kalender</a></p></div>
+  <div class="cd rv" data-cd></div>
+ </section>
+ <section class="pad c">
+  <p class="k rv" style="color:var(--acc)">Our Moments</p><h2 class="t2 rv">Galeri</h2>
+  <div class="gal"><div class="ph rv" data-lb><svg><use href="#c-back"/></svg></div><div class="ph rv d1" data-lb style="--ph:linear-gradient(180deg,#efe7d6,#dccfb4)"><svg><use href="#c-bride"/></svg></div><div class="ph rv" data-lb style="--ph:linear-gradient(180deg,#efe7d6,#dccfb4)"><svg><use href="#c-groom"/></svg></div><div class="ph rv d1" data-lb><svg><use href="#c-pair"/></svg></div></div>
+ </section>
+ <section class="pad c" style="background:#ebe8de"><p class="k rv" style="color:var(--acc)">Tanda Kasih</p><h2 class="t2 rv">Amplop Digital</h2><div id="kado"></div></section>
+ <section class="pad"><div class="c"><p class="k rv" style="color:var(--acc)">Doa &amp; Ucapan</p><h2 class="t2 rv">Buku Tamu</h2></div><div id="ucapan" class="rv" style="margin-top:22px"></div></section>
+ <section class="pad c green"><svg class="sprig rv" style="color:#c9d2c1" viewBox="0 0 90 40"><path d="M2 30q43-24 86 0M24 20q-2-10 6-14 4 8-6 14M45 15q0-10 8-13 2 9-8 13M66 20q2-10-6-14-4 8 6 14"/></svg><h2 class="t2 rv">Terima Kasih</h2><p class="lead rv" style="color:#d5dccd">Merupakan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p><p class="names rv" style="color:#fff;font-size:34px">Fajar &amp; Salsa</p></section>
+</div>
+<script src="art.js"></script><script src="core.js"></script>
+<script>
+/* karangan daun di sampul */
+(function(){const s=document.getElementById("wr");let h="";for(let i=0;i<18;i++){const a=i*360/18,f=i%2?1:-1;h+=`<path pathLength="1" style="animation-delay:${.3+i*.05}s" transform="rotate(${a}) translate(0,-96) rotate(${f*55})" d="M0 0q13-15 0-34q-13 19 0 34M0 0v-20"/>`;}s.insertAdjacentHTML("beforeend",h);})();
+Inv.init({slug:"sage",name:"Daun Sage",couple:["Fajar Nugraha","Salsabila Putri"],date:"2027-07-18T08:00:00+08:00",music:"musicbox",title:"Pernikahan Fajar & Salsa",colors:["#8A9A82","#C2A66B","#ffffff"],
+ onOpened(){/* sulur tumbuh mengikuti guliran */const v=document.getElementById("vine"),H=document.querySelector(".app").scrollHeight;v.setAttribute("viewBox","0 0 34 "+H);let d="M17 0";for(let y=0,i=0;y<H;y+=150,i++){const s=i%2?1:-1;d+=` q${s*16} 38 0 75 q${-s*10}-4 ${-s*14} 8 q${s*12} 4 ${s*14}-8 q${-s*16} 38 0 75`;}v.firstElementChild.setAttribute("d",d);}});
+Inv.fx("#fx",{type:"leaf",colors:["#8A9A82","#a9b6a1","#C2A66B"],n:12,size:7,speed:.8});
+Inv.gifts("#kado");Inv.wishes("#ucapan");
+</script>
+</body></html>

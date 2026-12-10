@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Arga & Kirana · Tema Paspor</title><meta name="robots" content="noindex"><meta name="theme-color" content="#1F2E4D">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="core.css">
+<style>
+:root{--page:#10182b;--bg:#EDE6D6;--ink:#1F2E4D;--muted:#6f7890;--acc:#1F2E4D;--card:#F8F3E7;--line:#c9c0aa;--field:#fffdf6;--f-disp:"Bebas Neue",sans-serif;--f-body:"Space Mono",monospace;--r:8px;--r-btn:6px;--gold:#D8B56A;--red:#B83A3A;--blue:#2F5D9B;--green:#2E7D5B;
+ --gl:repeating-radial-gradient(circle at 0 0,transparent 0 9px,rgba(31,46,77,.06) 9px 10px),repeating-radial-gradient(circle at 100% 0,transparent 0 9px,rgba(31,46,77,.05) 9px 10px);
+ --a-hijab:#e9e2d2;--a-hijab2:#cdc4ae;--a-dress:#f6f1e4;--a-suit:#1F2E4D;--a-suit2:#172238;--a-flower:#D8B56A;--a-leaf:#8fa58a;--a-gold:#D8B56A;--ph:linear-gradient(180deg,#cfd8e6,#a9b6cc)}
+body{font-size:13px;line-height:1.6}
+h1,h2,h3{font-family:var(--f-disp);font-weight:400;letter-spacing:.06em}
+.k{font:400 10px var(--f-body);letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+/* sampul: paspor */
+.cover .in{background:radial-gradient(circle at 50% 40%,#2c426e,#10182b);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;perspective:1400px;transition:transform 1s ease-in 1s,opacity .5s ease 1.5s}
+.opening .cover .in{transform:scale(3);opacity:0}
+.pp{position:relative;width:64%;aspect-ratio:.7}
+.pp .pg{position:absolute;inset:0;background:var(--gl),var(--card);border-radius:4px 12px 12px 4px;display:flex;align-items:center;justify-content:center;color:var(--ink);font:400 30px var(--f-disp);letter-spacing:.1em}
+.pp .cv{position:absolute;inset:0;background:linear-gradient(120deg,#263a63,#1F2E4D 60%,#172238);border-radius:4px 12px 12px 4px;transform-origin:0 50%;transition:transform 1.2s cubic-bezier(.6,0,.3,1);backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;box-shadow:0 24px 50px rgba(0,0,0,.5),inset 6px 0 0 rgba(0,0,0,.25);color:var(--gold)}
+.opening .pp .cv{transform:rotateY(-165deg)}
+.pp h1{font-size:40px;line-height:1}.pp .em{width:86px;height:86px;border:2px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 5px #1F2E4D,0 0 0 6px var(--gold)}
+.pp .em svg{width:54px;height:38px}
+.cover .g{font:700 16px var(--f-body);margin:4px 0 16px}.cover .btn{background:var(--gold);color:#172238}
+/* halaman identitas */
+.sec{padding:34px 20px}
+.id{background:var(--gl),var(--card);border-radius:12px;padding:16px 14px 12px;box-shadow:0 14px 30px rgba(31,46,77,.18);border:1px solid var(--line)}
+.id header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:4px;margin-bottom:12px}
+.id header b{font:400 24px var(--f-disp);letter-spacing:.1em}
+.id .g2{display:grid;grid-template-columns:92px 1fr;gap:12px}
+.id .ph{aspect-ratio:3/4;border-radius:4px;border:1px solid var(--line)}
+.f{margin-bottom:7px}.f small{display:block;font-size:8.5px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}.f b{font:400 19px/1.1 var(--f-disp);letter-spacing:.05em}
+.mrz{font:400 10.5px/1.5 var(--f-body);letter-spacing:.08em;margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);word-break:break-all;opacity:.8}
+.tt{font-size:36px;line-height:1;text-align:center}.sub{text-align:center;color:var(--muted);margin-top:4px}
+/* boarding pass */
+.bp{display:grid;grid-template-columns:1fr 92px;margin-top:20px;filter:drop-shadow(0 12px 20px rgba(31,46,77,.2))}
+.bp .m{background:var(--card);border-radius:14px 0 0 14px;overflow:hidden}
+.bp .m header{background:var(--ink);color:#fff;display:flex;justify-content:space-between;padding:7px 12px;font:400 17px var(--f-disp);letter-spacing:.1em}
+.bp .m>div{padding:12px}
+.rt{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;margin-bottom:8px}
+.rt b{font:400 40px/1 var(--f-disp)}.rt small{display:block;font-size:9px;color:var(--muted)}.rt div:last-child{text-align:right}
+.rt svg{width:38px;height:22px;color:var(--gold);animation:fly 2.4s ease-in-out infinite}
+@keyframes fly{50%{transform:translateX(6px)}}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px}
+.bp .s{background:var(--card);border-radius:0 14px 14px 0;border-left:2px dashed var(--line);padding:10px 8px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;transition:transform .7s cubic-bezier(.5,0,.3,1.3);transform-origin:0 100%;cursor:pointer;position:relative}
+.bp .s::before,.bp .s::after{content:"";position:absolute;left:-9px;width:16px;height:16px;border-radius:50%;background:var(--bg)}.bp .s::before{top:-8px}.bp .s::after{bottom:-8px}
+.bp.torn .s{transform:translate(8px,10px) rotate(7deg)}
+.bar{width:100%;height:44px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 9px,var(--ink) 9px 12px,transparent 12px 14px)}
+.acts{display:none;gap:6px;justify-content:center;margin-top:12px}.torn+.acts{display:flex}
+/* rute */
+.route{position:relative;height:560px;margin-top:10px}
+.route svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.route path.d{fill:none;stroke:var(--line);stroke-width:2.5;stroke-dasharray:3 9;stroke-linecap:round}
+.route path.s{fill:none;stroke:var(--red);stroke-width:2.5;stroke-linecap:round}
+.pin{position:absolute;width:44%;background:var(--card);border-radius:10px;padding:10px 12px;box-shadow:0 8px 18px rgba(31,46,77,.15)}
+.pin b{font:400 21px var(--f-disp);display:block;line-height:1.1}.pin small{color:var(--red);font-size:10px;letter-spacing:.14em}
+/* cap visa */
+.visa{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.visa>div{position:relative}.visa .ph{aspect-ratio:1;border-radius:8px;border:1px solid var(--line)}
+.stp{position:absolute;right:-6px;bottom:-8px;border:3px solid;border-radius:50%;width:78px;height:78px;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 15px/1 var(--f-disp);letter-spacing:.06em;text-align:center;transform:rotate(-16deg) scale(2.6);opacity:0;transition:transform .4s cubic-bezier(.3,1.5,.5,1) .4s,opacity .2s .4s;background:rgba(248,243,231,.6)}
+.stp small{font:400 7px var(--f-body);letter-spacing:.1em}.stp.q{border-radius:8px;width:96px;height:52px;left:-6px;right:auto;top:-10px;bottom:auto;transform:rotate(9deg) scale(2.6)}
+.in .stp{opacity:.9;transform:rotate(-16deg)}.in .stp.q{transform:rotate(9deg)}
+/* papan keberangkatan */
+.board{background:#11151c;color:#ffc94d;border-radius:12px;padding:16px 14px;margin-top:20px;font-family:var(--f-body)}
+.board .r{display:grid;grid-template-columns:62px 1fr 54px;gap:8px;padding:6px 0;border-bottom:1px solid #262c37;font-size:12px}.board .r b{color:#7dffb0;font-weight:400}
+.cd{margin-top:14px;max-width:none}.cd div{background:#1c222c;border-radius:6px;padding:10px 0 6px}.cd b{font:400 34px var(--f-disp);color:#ffc94d}.cd span{color:#8792a3}
+.bank{border-radius:14px;position:relative;margin-left:24px}.bank::before{content:"";position:absolute;left:-24px;top:50%;width:24px;height:2px;background:var(--red)}.bank::after{content:"";position:absolute;left:10px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
+.bank b{font-family:var(--f-disp);font-size:28px}
+.form{background:var(--gl),var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 14px;margin-top:20px}
+.thx{display:inline-block;border:4px double var(--green);color:var(--green);font:400 36px var(--f-disp);padding:6px 22px;transform:rotate(-6deg);margin-top:18px}
+</style></head>
+<body class="locked">
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="pl" viewBox="0 0 48 28"><path fill="currentColor" d="M2 16l6-1 8 3 9-2L12 2l5-1 17 13 9-2c3-1 5 1 4 3s-3 3-6 4l-30 6-4-5 5-2z"/></symbol></defs></svg>
+<div class="cover"><div class="in">
+ <div class="pp"><div class="pg">VISA</div>
+  <div class="cv"><p class="k" style="color:var(--gold)">Undangan Pernikahan</p><div class="em"><svg><use href="#c-rings"/></svg></div><h1>Paspor</h1><p class="k" style="color:var(--gold)">Arga &amp; Kirana</p></div></div>
+ <p class="k" style="margin-top:26px;color:#aab4cc">Penumpang Yth.</p><p class="g guest">Tamu Undangan</p>
+ <button class="btn" type="button" data-open>Buka Paspor</button>
+</div></div>
+<div class="app">
+ <section class="sec">
+  <div class="id rv" data-rv="f">
+   <header><b>PASPOR CINTA</b><span class="k">No. AK12022028</span></header>
+   <div class="g2"><div class="ph" data-lb><svg><use href="#c-pair"/></svg></div>
+    <div><div class="f"><small>Mempelai pria / Groom</small><b>Arga Pradana</b></div><div class="f"><small>Mempelai wanita / Bride</small><b>Kirana Dewi</b></div><div class="f"><small>Tanggal / Date</small><b>12 FEB 2028</b></div><div class="f"><small>Tujuan / Destination</small><b>Pelaminan</b></div></div></div>
+   <p class="mrz">P&lt;IDNARGA&lt;&lt;KIRANA&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;<br>12022028&lt;&lt;SAH&lt;&lt;SELAMANYA&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</p>
+  </div>
+  <p class="sub rv" style="margin-top:16px">Putra Bapak Haryono &amp; Ibu Wulan<br>Putri Bapak Sudirman &amp; Ibu Asih</p>
+ </section>
+ <section class="sec" style="padding-top:8px">
+  <h2 class="tt rv">Boarding Pass Anda</h2><p class="sub rv">Ketuk potongan tiket di kanan untuk menyobeknya</p>
+  <div class="bp rv" data-rv="l"><div class="m"><header><span>AKAD NIKAH</span><span>AK 1202</span></header><div>
+    <div class="rt"><div><b>LJG</b><small>Lajang</small></div><svg><use href="#pl"/></svg><div><b>SAH</b><small>Menikah</small></div></div>
+    <div class="fg"><div class="f"><small>Penumpang</small><b class="guest" style="font-size:15px">Tamu Undangan</b></div><div class="f"><small>Tanggal</small><b>12 FEB 2028</b></div><div class="f"><small>Boarding</small><b>08.00 WITA</b></div><div class="f"><small>Gate</small><b style="font-size:15px">Masjid Agung Contoh</b></div></div></div></div>
+   <div class="s"><span class="k">Kursi</span><b style="font:400 30px var(--f-disp)">VIP</b><div class="bar"></div></div></div>
+  <div class="acts"><a class="btn sm" data-map>Lihat Lokasi</a><a class="btn ghost sm" data-cal>Simpan ke Kalender</a></div>
+  <div class="bp rv" data-rv="r"><div class="m"><header><span>RESEPSI</span><span>RS 1202</span></header><div>
+    <div class="rt"><div><b>SAH</b><small>Menikah</small></div><svg><use href="#pl"/></svg><div><b>BHG</b><small>Bahagia</small></div></div>
+    <div class="fg"><div class="f"><small>Penumpang</small><b class="guest" style="font-size:15px">Tamu Undangan</b></div><div class="f"><small>Tanggal</small><b>12 FEB 2028</b></div><div class="f"><small>Boarding</small><b>11.00 WITA</b></div><div class="f"><small>Gate</small><b style="font-size:15px">Gedung Serbaguna Contoh</b></div></div></div></div>
+   <div class="s"><span class="k">Kursi</span><b style="font:400 30px var(--f-disp)">VIP</b><div class="bar"></div></div></div>
+  <div class="acts"><a class="btn sm" data-map>Lihat Lokasi</a><a class="btn ghost sm" data-cal>Simpan ke Kalender</a></div>
+  <div class="board rv"><div class="r"><span>AK1202</span><span>PELAMINAN</span><b>ON TIME</b></div><div class="r"><span>RS1202</span><span>RESEPSI</span><b>ON TIME</b></div><p style="font-size:10px;letter-spacing:.2em;margin-top:10px;color:#8792a3">KEBERANGKATAN DALAM</p><div class="cd" data-cd></div></div>
+ </section>
+ <section class="sec">
+  <h2 class="tt rv">Rute Perjalanan Kami</h2><p class="sub rv">Gulir, dan pesawat akan terbang mengikuti rutenya</p>
+  <div class="route" id="route"><svg viewBox="0 0 350 560" preserveAspectRatio="none"><path class="d" id="rp" d="M60 30C300 40 320 150 200 200S20 300 120 370s230 60 170 160"/><path class="s" id="rs" d="M60 30C300 40 320 150 200 200S20 300 120 370s230 60 170 160"/></svg>
+   <svg id="plane" style="width:44px;height:26px;color:var(--ink);inset:auto;left:0;top:0;position:absolute"><use href="#pl"/></svg>
+   <div class="pin rv" style="left:4%;top:56px"><small>2022 · TRANSIT 1</small><b>Awal Bertemu</b>Sama-sama menunggu penerbangan yang tertunda.</div>
+   <div class="pin rv" style="right:2%;top:236px"><small>2026 · TRANSIT 2</small><b>Lamaran</b>Niat baik disampaikan kepada keluarga.</div>
+   <div class="pin rv" style="left:6%;top:420px"><small>2028 · TUJUAN</small><b>Pernikahan</b>Mendarat dengan selamat di pelaminan.</div></div>
+ </section>
+ <section class="sec" style="padding-top:0">
+  <h2 class="tt rv">Halaman Visa</h2><p class="sub rv">Kenangan yang sudah dicap sah</p>
+  <div class="visa"><div class="rv"><div class="ph" data-lb><svg><use href="#c-groom"/></svg></div><span class="stp" style="color:var(--blue)"><small>IMIGRASI HATI</small>DITERIMA<small>2022</small></span></div>
+   <div class="rv d1"><div class="ph" data-lb><svg><use href="#c-bride"/></svg></div><span class="stp q" style="color:var(--red)">LAMARAN<small>DISETUJUI · 2026</small></span></div>
+   <div class="rv"><div class="ph" data-lb><svg><use href="#c-back"/></svg></div><span class="stp q" style="color:var(--green)">BERANGKAT<small>BERDUA</small></span></div>
+   <div class="rv d1"><div class="ph" data-lb><svg><use href="#c-pair"/></svg></div><span class="stp" style="color:var(--red)"><small>12 FEB 2028</small>SAH!<small>SELAMANYA</small></span></div></div>
+ </section>
+ <section class="sec"><h2 class="tt rv">Label Bagasi</h2><p class="sub rv">Titip tanda kasih untuk kedua mempelai</p><div id="kado" style="margin-top:8px"></div></section>
+ <section class="sec"><h2 class="tt rv">Kartu Kedatangan</h2><p class="sub rv">Isi ucapan dan konfirmasi kehadiran Anda</p><div class="form rv"><div id="ucapan"></div></div></section>
+ <section class="sec c" style="padding-bottom:60px"><h2 class="tt rv">Selamat Menikmati Perjalanan</h2><p class="sub rv">Kehadiran dan doa restu Anda adalah kebahagiaan bagi kami.</p><p class="thx rv" data-rv="z">TERIMA KASIH</p><p class="k rv" style="margin-top:18px">Arga &amp; Kirana</p></section>
+</div>
+<script src="art.js"></script><script src="core.js"></script>
+<script>
+const rp=document.getElementById("rp"),rs=document.getElementById("rs"),plane=document.getElementById("plane"),route=document.getElementById("route"),L=rp.getTotalLength();
+rs.style.strokeDasharray=L;rs.style.strokeDashoffset=L;
+Inv.init({slug:"paspor",name:"Paspor",couple:["Arga Pradana","Kirana Dewi"],date:"2028-02-12T08:00:00+08:00",music:"lofi",openDelay:2000,title:"Pernikahan Arga & Kirana",colors:["#D8B56A","#B83A3A","#2F5D9B","#fff"],
+ onScroll(){const r=route.getBoundingClientRect(),vh=innerHeight;if(r.bottom<0||r.top>vh)return;const t=Math.max(0,Math.min(1,(vh*.6-r.top)/r.height)),p=rp.getPointAtLength(L*t),q=rp.getPointAtLength(Math.min(L,L*t+2)),sx=r.width/350,sy=r.height/560;
+  plane.style.transform="translate("+(p.x*sx-22)+"px,"+(p.y*sy-13)+"px) rotate("+Math.atan2((q.y-p.y)*sy,(q.x-p.x)*sx)*57.3+"deg)";rs.style.strokeDashoffset=L*(1-t);}});
+document.querySelectorAll(".bp .s").forEach(s=>s.addEventListener("click",()=>{const b=s.parentNode;if(b.classList.toggle("torn"))Inv.toast("Tiket disobek. Simpan tanggalnya ya!");}));
+Inv.gifts("#kado");Inv.wishes("#ucapan",{btn:"Serahkan Kartu"});
+</script>
+</body></html>

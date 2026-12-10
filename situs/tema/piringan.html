@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Yudha & Tiara · Tema Piringan Hitam</title><meta name="robots" content="noindex"><meta name="theme-color" content="#E8643A">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="core.css">
+<style>
+:root{--page:#151515;--bg:#F2E8D9;--ink:#151515;--muted:#7d7466;--acc:#E8643A;--card:#fbf5ea;--line:#d9ccb6;--f-disp:"DM Serif Display",serif;--f-body:"Space Grotesk",sans-serif;--r:14px;--teal:#2C6E6A;--mus:#E3B04B;
+ --vinyl:repeating-radial-gradient(circle,#0c0c0c 0 2px,#1d1d1d 2px 3px),#111;
+ --a-hijab:#F2E8D9;--a-hijab2:#d9ccb6;--a-dress:#fbf5ea;--a-suit:#2C6E6A;--a-suit2:#20524f;--a-peci:#151515;--a-flower:#E8643A;--a-leaf:#E3B04B;--a-gold:#E3B04B;--ph:var(--mus)}
+h1,h2,h3{font-family:var(--f-disp);font-weight:400}
+.k{font:600 10.5px var(--f-body);letter-spacing:.28em;text-transform:uppercase}
+/* sampul: sampul album + piringan */
+.cover .in{background:radial-gradient(circle at 50% 38%,#3a3a3a,#151515 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#F2E8D9;text-align:center;padding:20px;overflow:hidden}
+.alb{position:relative;width:74%;aspect-ratio:1}
+.alb .vn{position:absolute;inset:4%;border-radius:50%;background:radial-gradient(circle,var(--acc) 0 17%,#111 17.5% 19%,transparent 19.5%),var(--vinyl);transform:translateX(38%);transition:transform 1.1s cubic-bezier(.6,0,.3,1);animation:spin 3s linear infinite;box-shadow:0 0 0 2px #4a4a4a,inset 0 0 0 26px rgba(255,255,255,.04)}
+.alb .sl{position:absolute;inset:0;background:radial-gradient(circle at 100% 100%,var(--mus) 0 34%,var(--teal) 34.5% 52%,#F2E8D9 52.5% 70%,transparent 70.5%),var(--acc);display:flex;flex-direction:column;justify-content:space-between;padding:16px;text-align:left;color:#151515;box-shadow:0 20px 50px rgba(0,0,0,.6);transition:transform 1.1s cubic-bezier(.6,0,.3,1),opacity .6s ease .5s}
+.alb h1{font-size:34px;line-height:1}
+.opening .alb .vn{transform:translateX(0) scale(1.9)}.opening .alb .sl{transform:translateX(-130%) rotate(-12deg);opacity:0}
+.opening .cover .in{opacity:0;transition:opacity .5s ease .9s}
+@keyframes spin{to{rotate:360deg}}
+.cover .g{font:600 19px var(--f-body);margin:4px 0 16px}
+/* isi */
+.hero{padding:70px 24px 40px;text-align:center;overflow:hidden}
+.deck{position:relative;width:82%;aspect-ratio:1;margin:0 auto}
+.rec{position:absolute;inset:0;border-radius:50%;background:var(--vinyl);box-shadow:0 20px 40px rgba(0,0,0,.35);animation:spin 4s linear infinite;animation-play-state:paused}
+.playing .rec{animation-play-state:running}
+.rec::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(transparent 0 40deg,rgba(255,255,255,.16) 60deg,transparent 80deg 220deg,rgba(255,255,255,.12) 240deg,transparent 260deg)}
+.lab{position:absolute;inset:31%;border-radius:50%;background:var(--acc);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#151515;z-index:1;font:400 17px/1.05 var(--f-disp)}
+.lab::after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--bg)}
+.lab small{font:600 7px var(--f-body);letter-spacing:.2em;margin:12px 0}
+.arm{position:absolute;right:-4%;top:-6%;width:16%;height:66%;transform-origin:50% 8%;transform:rotate(-24deg);transition:transform 1s ease;z-index:2}
+.playing .arm{transform:rotate(6deg)}
+.arm::before{content:"";position:absolute;left:50%;top:6%;width:5px;height:84%;margin-left:-2px;background:#8a8a8a;border-radius:3px}
+.arm::after{content:"";position:absolute;left:50%;top:0;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:#555}
+.hero h2{font-size:46px;line-height:1.05;margin-top:30px}.hero h2 i{color:var(--acc)}
+.eq{display:flex;gap:4px;justify-content:center;align-items:flex-end;height:26px;margin-top:14px}
+.eq i{width:5px;height:6px;background:var(--acc);border-radius:2px}.playing .eq i{animation:eq2 .9s ease-in-out infinite}
+.eq i:nth-child(2n){animation-delay:-.3s}.eq i:nth-child(3n){animation-delay:-.6s}.eq i:nth-child(5n){background:var(--teal)}
+@keyframes eq2{50%{height:26px}}
+.trk{margin-top:26px;text-align:left;border-top:1px solid var(--ink)}
+.trk a{display:grid;grid-template-columns:34px 1fr auto;gap:8px;align-items:center;padding:13px 2px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:500}
+.trk a span:first-child{color:var(--acc);font-weight:700}.trk a span:last-child{color:var(--muted);font-size:12px}
+.trk a:active{background:rgba(232,100,58,.12)}
+.sec{padding:60px 24px}
+.no{font:700 12px var(--f-body);letter-spacing:.2em;color:var(--acc)}
+.tt{font-size:40px;line-height:1.05;margin:2px 0 18px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.duo .ph{aspect-ratio:1;border-radius:6px}.duo div:nth-child(2) .ph{--ph:var(--teal);--a-hijab:#fbf5ea}
+.duo h3{font-size:22px;margin-top:10px;line-height:1.1}.duo p{font-size:12.5px;color:var(--muted);line-height:1.45}
+.dk{background:#151515;color:#F2E8D9;--ink:#F2E8D9;--muted:#a79f90;--card:#1f1f1f;--line:#3a3a3a;--field:#1f1f1f}
+.ly p{font:400 27px/1.25 var(--f-disp);color:#5a564d;margin-bottom:18px;transition:color .5s,transform .5s;transform-origin:0 50%}
+.ly p.on{color:#F2E8D9;transform:scale(1.03)}.ly p.on i{color:var(--acc)}
+.tour{border-top:1px solid var(--ink)}
+.tour div{display:grid;grid-template-columns:76px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.tour b{font:400 46px/.9 var(--f-disp);color:var(--acc)}.tour b small{display:block;font:700 10px var(--f-body);letter-spacing:.2em;color:var(--ink);margin-top:6px}
+.tour h3{font-size:24px}.tour p{font-size:13.5px;color:var(--muted)}
+.cd{margin-top:28px}.cd div{background:#151515;color:#F2E8D9;border-radius:10px;padding:12px 0 8px}.cd b{font-size:34px;color:var(--mus)}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal .ph{aspect-ratio:1;border-radius:4px}.gal .ph:nth-child(1){--ph:var(--acc)}.gal .ph:nth-child(2){--ph:var(--teal)}.gal .ph:nth-child(3){--ph:#F2E8D9}.gal .ph:nth-child(4){--ph:var(--mus)}
+/* pemutar mini */
+.mini{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:460px;z-index:70;background:#151515;color:#F2E8D9;display:none;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;padding:8px 12px max(8px,env(safe-area-inset-bottom))}
+.opened .mini{display:grid}
+.mini::before{content:"";position:absolute;left:0;top:0;height:3px;width:calc(var(--sp,0)*100%);background:var(--acc)}
+.mini .d{width:44px;height:44px;border-radius:50%;background:radial-gradient(circle,var(--acc) 0 26%,transparent 27%),var(--vinyl);animation:spin 3s linear infinite;animation-play-state:paused}.playing .mini .d{animation-play-state:running}
+.mini b{display:block;font-weight:600;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mini small{font-size:11px;color:#a79f90}
+.mini button{width:38px;height:38px;border-radius:50%;border:0;background:transparent;color:#F2E8D9;font-size:16px;cursor:pointer}.mini button.pp{background:var(--acc);color:#151515}
+.mbtn{display:none!important}.order{bottom:70px}.toast{bottom:124px}.demo-note{padding-bottom:130px}
+</style></head>
+<body class="locked">
+<div class="cover"><div class="in">
+ <div class="alb"><div class="vn"></div><div class="sl"><p class="k">Side A · 2028</p><div><h1>Yudha<br>&amp; Tiara</h1><p class="k" style="margin-top:6px">The Wedding Album</p></div></div></div>
+ <p class="k" style="margin-top:34px;color:#a79f90">Diputar khusus untuk</p><p class="g guest">Tamu Undangan</p>
+ <button class="btn" type="button" data-open>▶&nbsp; Putar</button>
+</div></div>
+<div class="app">
+ <section class="hero" data-t="Pembuka">
+  <div class="deck rv" data-rv="z"><div class="rec"></div><div class="lab">Yudha<small>19 · 08 · 2028</small>Tiara</div><div class="arm"></div></div>
+  <div class="eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <p class="k rv" style="margin-top:14px;color:var(--teal)">Now Playing</p>
+  <h2 class="rv">Yudha <i>&amp;</i> Tiara</h2>
+  <p class="rv" style="color:var(--muted)">The Wedding Album · Sabtu, 19 Agustus 2028</p>
+  <div class="trk rv" id="trk"></div>
+ </section>
+ <section class="sec" data-t="Duet: Mempelai">
+  <p class="no rv">TRACK 01</p><h2 class="tt rv">Duet</h2>
+  <div class="duo"><div class="rv" data-rv="l"><div class="ph" data-lb><svg><use href="#c-groom"/></svg></div><h3>Yudha Pratama</h3><p>Putra Bapak Sugeng<br>&amp; Ibu Marni</p></div>
+   <div class="rv d2" data-rv="r"><div class="ph" data-lb><svg><use href="#c-bride"/></svg></div><h3>Tiara Maharani</h3><p>Putri Bapak Fauzi<br>&amp; Ibu Laila</p></div></div>
+ </section>
+ <section class="sec dk" data-t="Lirik: Kisah Kami">
+  <p class="no rv">TRACK 02</p><h2 class="tt rv">Lirik Kisah Kami</h2>
+  <div class="ly" id="ly"><p>Berawal dari <i>satu playlist</i> yang sama,</p><p>dua orang asing saling bertukar lagu.</p><p>Dari <i>nada</i> menjadi cerita,</p><p>dari cerita menjadi <i>kita</i>.</p><p>Kini kami menulis <i>bait terpanjang</i>:</p><p>selamanya, <i>bersama</i>.</p></div>
+ </section>
+ <section class="sec" data-t="Tur: Rangkaian Acara">
+  <p class="no rv">TRACK 03</p><h2 class="tt rv">Jadwal Tur</h2>
+  <div class="tour"><div class="rv"><b>19<small>AGU 2028</small></b><span><h3>Akad Nikah</h3><p>08.00 WITA · Masjid Agung Contoh<br>Jl. Wijaya Kusuma No. 4</p></span></div>
+   <div class="rv"><b>19<small>AGU 2028</small></b><span><h3>Resepsi</h3><p>11.00 WITA – selesai · Gedung Serbaguna Contoh<br>Jl. Wijaya Kusuma No. 16</p><p style="margin-top:10px"><a class="btn sm" data-map>Lihat Lokasi</a> <a class="btn ghost sm" data-cal>Kalender</a></p></span></div></div>
+  <p class="k rv" style="margin-top:30px;color:var(--teal)">Rilis dalam</p><div class="cd rv" data-cd style="margin-top:10px"></div>
+ </section>
+ <section class="sec" data-t="Sampul Album: Galeri" style="padding-top:10px">
+  <p class="no rv">TRACK 04</p><h2 class="tt rv">Sampul Album</h2>
+  <div class="gal"><div class="ph rv" data-lb><svg><use href="#c-pair"/></svg></div><div class="ph rv d1" data-lb><svg><use href="#c-bride"/></svg></div><div class="ph rv" data-lb><svg><use href="#c-groom"/></svg></div><div class="ph rv d1" data-lb><svg><use href="#c-back"/></svg></div></div>
+ </section>
+ <section class="sec dk" data-t="Bonus: Amplop Digital"><p class="no rv">TRACK 05</p><h2 class="tt rv">Bonus Track</h2><p class="rv" style="color:var(--muted)">Doa restu Anda sudah menjadi hadiah terindah. Bila ingin mengirim tanda kasih:</p><div id="kado"></div></section>
+ <section class="sec" data-t="Fan Mail: Ucapan"><p class="no rv">TRACK 06</p><h2 class="tt rv">Fan Mail</h2><div id="ucapan" class="rv"></div></section>
+ <section class="sec dk" data-t="Penutup" style="text-align:center"><p class="no rv">OUTRO</p><h2 class="rv" style="font-size:54px;line-height:1">Terima<br><i style="color:var(--acc)">kasih</i></h2><p class="rv" style="color:var(--muted);margin-top:12px">Sampai jumpa di hari bahagia kami.<br>Yudha &amp; Tiara</p></section>
+</div>
+<div class="mini"><div class="d"></div><div style="min-width:0"><b id="mt">Pembuka</b><small>Yudha &amp; Tiara · The Wedding Album</small></div><div><button type="button" id="pv" aria-label="Sebelumnya">⏮</button><button type="button" class="pp" id="pp" aria-label="Putar atau jeda">⏸</button><button type="button" id="nx" aria-label="Berikutnya">⏭</button></div></div>
+<script src="art.js"></script><script src="core.js"></script>
+<script>
+const secs=[...document.querySelectorAll("[data-t]")],mt=document.getElementById("mt");let cur=0;
+document.getElementById("trk").innerHTML=secs.slice(1).map((s,i)=>'<a href="#" data-i="'+(i+1)+'"><span>0'+(i+1)+'</span><span>'+s.dataset.t+'</span><span>▶</span></a>').join("");
+const go=i=>{i=Math.max(0,Math.min(secs.length-1,i));scrollTo({top:secs[i].getBoundingClientRect().top+scrollY-10,behavior:"smooth"});};
+document.getElementById("trk").addEventListener("click",e=>{const a=e.target.closest("a");if(a){e.preventDefault();go(+a.dataset.i);}});
+document.getElementById("pv").onclick=()=>go(cur-1);document.getElementById("nx").onclick=()=>go(cur+1);
+document.getElementById("pp").onclick=()=>Inv.music.toggle();
+document.addEventListener("inv:music",e=>document.getElementById("pp").textContent=e.detail?"⏸":"▶");
+Inv.init({slug:"piringan",name:"Piringan Hitam",couple:["Yudha Pratama","Tiara Maharani"],date:"2028-08-19T08:00:00+08:00",music:"lofi",openDelay:1500,title:"Pernikahan Yudha & Tiara",colors:["#E8643A","#2C6E6A","#E3B04B","#F2E8D9"],
+ onScroll(){const m=innerHeight*.45;let k=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<m)k=i;});if(k!==cur){cur=k;mt.textContent=secs[k].dataset.t;}}});
+/* lirik menyala seperti karaoke */
+const lo=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle("on",e.isIntersecting)),{rootMargin:"-38% 0px -38% 0px"});document.querySelectorAll("#ly p").forEach(p=>lo.observe(p));
+Inv.gifts("#kado");Inv.wishes("#ucapan",{btn:"Kirim Fan Mail"});
+</script>
+</body></html>

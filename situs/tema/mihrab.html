@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fikri & Aisyah · Tema Mihrab</title><meta name="robots" content="noindex"><meta name="theme-color" content="#0A2A24">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="core.css">
+<style>
+@property --h{syntax:"<percentage>";inherits:false;initial-value:0%}
+:root{--page:#061a16;--bg:#F6EFDE;--ink:#1f3a33;--muted:#7d8a80;--acc:#0F3D33;--card:#fffaf0;--line:#dccfae;--f-disp:"El Messiri",serif;--f-body:"Jost",sans-serif;--gold:#C8A75B;--goldl:#EAD49A;--deep:#0A2A24;
+ --st:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%23C8A75B' stroke-opacity='.3'%3E%3Crect x='12' y='12' width='24' height='24'/%3E%3Crect x='12' y='12' width='24' height='24' transform='rotate(45 24 24)'/%3E%3Cpath d='M0 24h7M41 24h7M24 0v7M24 41v7'/%3E%3C/g%3E%3C/svg%3E");
+ --a-hijab:#f3ead2;--a-hijab2:#dccb9f;--a-dress:#14584a;--a-suit:#f1e7cf;--a-suit2:#d9cba6;--a-shirt:#C8A75B;--a-peci:#0A2A24;--a-flower:#fff;--a-leaf:#C8A75B;--a-gold:#C8A75B;--ph:linear-gradient(180deg,#1a6453,#0A2A24)}
+h1,h2,h3{font-family:var(--f-disp);font-weight:500}
+.k{font:400 10.5px var(--f-body);letter-spacing:.4em;text-transform:uppercase}
+.mh{clip-path:url(#mih)}
+/* sampul */
+.cover{-webkit-mask:radial-gradient(circle at 50% 54%,transparent var(--h),#000 calc(var(--h) + .5%));mask:radial-gradient(circle at 50% 54%,transparent var(--h),#000 calc(var(--h) + .5%));transition:--h 1.5s cubic-bezier(.6,0,.3,1)}
+.opening .cover{--h:130%}
+.cover .in{background:var(--st),radial-gradient(circle at 50% 54%,#14584a,var(--deep) 70%);color:#fff;text-align:center}
+.arc{position:absolute;left:9%;right:9%;top:13%;bottom:6%;background:linear-gradient(160deg,#EAD49A,#C8A75B,#8f7434)}
+.arc>div{position:absolute;inset:4px;background:var(--st),linear-gradient(180deg,#0f4a3e,var(--deep));display:flex;flex-direction:column;align-items:center;justify-content:center;padding:26% 14px 20px}
+.cover h1{font-size:40px;line-height:1.1;color:var(--goldl)}.cover h1 i{display:block;font:400 22px var(--f-body);color:#fff;opacity:.8}
+.cover .g{font:500 19px var(--f-body);margin:2px 0 14px}.cover .btn{background:linear-gradient(135deg,#EAD49A,#C8A75B);color:var(--deep)}
+.lamp{position:absolute;top:-4px;width:34px;height:94px;color:var(--gold);transform-origin:50% 0;animation:sw 4s ease-in-out infinite;z-index:3;filter:drop-shadow(0 8px 14px rgba(255,214,120,.5))}
+.lamp.a{left:7%}.lamp.b{right:7%;animation-delay:-2s;height:120px;width:42px}.lamp.c{left:27%;height:70px;width:26px;animation-delay:-1s}.lamp.d{right:27%;height:76px;width:28px;animation-delay:-3s}
+@keyframes sw{0%,100%{transform:rotate(5deg)}50%{transform:rotate(-5deg)}}
+/* isi */
+.hero{min-height:100svh;background:var(--st),linear-gradient(180deg,var(--deep),#0F3D33);color:#fff;text-align:center;padding:16vh 24px 60px;overflow:hidden}
+.hero h2{font-size:clamp(42px,12.5vw,54px);line-height:1.1;color:var(--goldl)}.hero h2 i{font:400 .5em var(--f-body);display:block;color:#fff;opacity:.85}
+.star{width:74px;height:74px;margin:0 auto;color:var(--gold);animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hp{width:68%;margin:26px auto 0;background:linear-gradient(160deg,#EAD49A,#C8A75B,#8f7434);padding:4px}
+.hp .ph{aspect-ratio:3/4.1}
+.tt{text-align:center;font-size:32px;color:var(--acc);line-height:1.15}.dark .tt{color:var(--goldl)}
+.lead{max-width:330px;margin:12px auto 0;text-align:center;color:var(--muted)}
+.ayat{max-width:340px;margin:0 auto;text-align:center}
+.ayat .ar{font-size:21px;color:var(--acc)}.ayat p.t{font:400 15.5px/1.7 var(--f-body);font-style:italic;min-height:9em;margin-top:8px}.ayat cite{font:500 12px var(--f-body);letter-spacing:.24em;color:#9a7f3e;font-style:normal}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px;text-align:center}
+.duo .hp{width:100%;margin:0}.duo h3{font-size:21px;color:var(--acc);margin-top:10px;line-height:1.2}.duo p{font-size:12.5px;color:var(--muted);line-height:1.5}
+.dark{background:var(--st),linear-gradient(180deg,#0F3D33,var(--deep));color:#eef3ea;--muted:#b9c7bd}
+.evc{background:var(--card);color:var(--ink);border-radius:120px 120px 14px 14px;padding:54px 20px 26px;margin-top:22px;text-align:center;border:1px solid var(--gold);box-shadow:0 0 0 5px rgba(200,167,91,.18),0 18px 40px rgba(0,0,0,.3)}
+.evc h3{font-size:27px;color:var(--acc)}.evc b{display:block;font:500 12px var(--f-body);letter-spacing:.22em;color:#9a7f3e;margin:2px 0 8px}.evc p{font-size:14px;color:#6f7d73}
+.cd{margin-top:34px}.cd b{font:500 36px var(--f-disp);color:var(--goldl)}
+.doa{font-size:22px;color:var(--goldl)}
+</style></head>
+<body class="locked">
+<svg width="0" height="0" style="position:absolute"><defs><clipPath id="mih" clipPathUnits="objectBoundingBox"><path d="M0 1V.36C0 .2 .2 .15 .34 .1 .42 .07 .47 .04 .5 0 .53 .04 .58 .07 .66 .1 .8 .15 1 .2 1 .36V1z"/></clipPath>
+<symbol id="ln" viewBox="0 0 40 110"><path d="M20 0v28" stroke="currentColor" fill="none"/><path d="M12 34h16l-3-7H15z" fill="currentColor"/><path d="M10 34h20l4 22-6 28H12L6 56z" fill="#ffd878" stroke="currentColor" stroke-width="1.5"/><path d="M20 34v50M10 34l6 50M30 34l-6 50M6 56h28" stroke="currentColor" fill="none"/><path d="M12 84h16l-3 8H15z" fill="currentColor"/><circle cx="20" cy="99" r="3" fill="currentColor"/></symbol>
+<symbol id="s8" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="10" y="10" width="28" height="28"/><rect x="10" y="10" width="28" height="28" transform="rotate(45 24 24)"/><circle cx="24" cy="24" r="8"/></g></symbol></defs></svg>
+<div class="cover"><div class="in">
+ <svg class="lamp a"><use href="#ln"/></svg><svg class="lamp b"><use href="#ln"/></svg>
+ <div class="arc mh"><div class="mh">
+  <p class="ar" style="font-size:22px;color:var(--goldl)">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+  <p class="k" style="margin-top:10px">The Wedding of</p><h1>Fikri<i>&amp;</i>Aisyah</h1>
+  <p class="k" style="margin-top:16px;opacity:.8">Kepada Yth.</p><p class="g guest">Tamu Undangan</p><button class="btn" type="button" data-open>Buka Undangan</button>
+ </div></div>
+</div></div>
+<div class="app">
+ <section class="hero">
+  <svg class="lamp a"><use href="#ln"/></svg><svg class="lamp c"><use href="#ln"/></svg><svg class="lamp d"><use href="#ln"/></svg><svg class="lamp b"><use href="#ln"/></svg>
+  <p class="k rv">Walimatul ‘Ursy</p><h2 class="rv">Fikri<i>&amp;</i>Aisyah</h2><p class="k rv" style="margin-top:12px;color:var(--goldl)">Jum’at · 3 Desember 2027</p>
+  <div class="hp mh rv" data-rv="z"><div class="ph mh" data-lb><svg><use href="#c-pair"/></svg></div></div>
+  <canvas class="fx" id="fx"></canvas>
+ </section>
+ <section class="pad">
+  <svg class="star rv"><use href="#s8"/></svg>
+  <div class="ayat rv" style="margin-top:14px"><p class="ar">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+   <p class="t" data-typed>“Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan dari jenismu sendiri, agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.”</p><cite>QS. AR-RUM : 21</cite></div>
+ </section>
+ <section class="pad" style="padding-top:0">
+  <h2 class="tt rv">Mempelai</h2>
+  <p class="ar c rv" style="font-size:20px;color:var(--acc);margin-top:6px">السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ</p>
+  <p class="lead rv">Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami.</p>
+  <div class="duo">
+   <div class="rv" data-rv="l"><div class="hp mh"><div class="ph mh" data-lb><svg><use href="#c-groom"/></svg></div></div><h3>Ahmad Fikri, Lc.</h3><p>Putra Bapak H. Mahmud<br>&amp; Ibu Hj. Khadijah</p></div>
+   <div class="rv d2" data-rv="r"><div class="hp mh"><div class="ph mh" data-lb><svg><use href="#c-bride"/></svg></div></div><h3>Aisyah Humaira</h3><p>Putri Bapak H. Ridwan<br>&amp; Ibu Hj. Zainab</p></div>
+  </div>
+ </section>
+ <section class="pad dark" style="overflow:hidden">
+  <svg class="lamp a"><use href="#ln"/></svg><svg class="lamp b"><use href="#ln"/></svg>
+  <p class="k c rv" style="color:var(--goldl)">Insya Allah</p><h2 class="tt rv">Rangkaian Acara</h2>
+  <div class="evc rv"><h3>Akad Nikah</h3><b>08.00 WITA</b><p>Jum’at, 3 Desember 2027<br>Masjid Agung Contoh, Jl. Pelita No. 9</p></div>
+  <div class="evc rv"><h3>Walimah</h3><b>13.30 WITA – SELESAI</b><p>Jum’at, 3 Desember 2027<br>Aula Serbaguna Contoh, Jl. Pelita No. 30</p><p style="margin-top:14px"><a class="btn sm" data-map>Lihat Lokasi</a> <a class="btn ghost sm" data-cal>Kalender</a></p></div>
+  <div class="cd rv" data-cd></div>
+ </section>
+ <section class="pad"><h2 class="tt rv">Amplop Digital</h2><p class="lead rv">Doa restu Anda adalah hadiah terindah. Bila berkenan memberi tanda kasih, dapat melalui:</p><div id="kado" style="margin-top:14px"></div></section>
+ <section class="pad" style="background:#efe6cf"><h2 class="tt rv">Ucapan &amp; Doa</h2><div id="ucapan" class="rv" style="margin-top:22px"></div></section>
+ <section class="pad dark" style="text-align:center"><svg class="star rv"><use href="#s8"/></svg>
+  <p class="ar doa rv" style="margin-top:14px">بَارَكَ اللهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+  <p class="lead rv">“Semoga Allah memberkahimu, melimpahkan berkah atasmu, dan mengumpulkan kalian berdua dalam kebaikan.”</p>
+  <h2 class="tt rv" style="margin-top:26px">Jazakumullahu Khairan</h2><p class="rv" style="font:500 26px var(--f-disp);margin-top:6px">Fikri &amp; Aisyah</p></section>
+</div>
+<script src="art.js"></script><script src="core.js"></script>
+<script>
+Inv.init({slug:"mihrab",name:"Mihrab",couple:["Ahmad Fikri","Aisyah Humaira"],date:"2027-12-03T08:00:00+08:00",music:"gambus",openDelay:1500,title:"Pernikahan Fikri & Aisyah",colors:["#C8A75B","#EAD49A","#14584a","#fff"]});
+Inv.fx("#fx",{type:"spark",colors:["#EAD49A","#fff"],n:20,size:8,speed:.6});
+Inv.gifts("#kado");Inv.wishes("#ucapan");
+</script>
+</body></html>

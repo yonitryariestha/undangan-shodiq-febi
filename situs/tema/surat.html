@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hafiz & Zahra · Tema Surat Cinta</title><meta name="robots" content="noindex"><meta name="theme-color" content="#3b2a20">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="core.css">
+<style>
+:root{--page:#241812;--bg:#4a3528;--ink:#2a2a35;--muted:#7c7468;--acc:#2B4C7E;--card:#FBF6EA;--line:#d8cdb6;--field:#fffdf6;--f-disp:"Caveat",cursive;--f-body:"Special Elite",monospace;--r:4px;--r-btn:4px;--red:#C8412F;--blue:#2B4C7E;--paper:#F6EEDD;
+ --air:repeating-linear-gradient(135deg,var(--red) 0 12px,var(--paper) 12px 24px,var(--blue) 24px 36px,var(--paper) 36px 48px);
+ --a-hijab:#f3e9d6;--a-hijab2:#d9c9a8;--a-dress:#fbf6ea;--a-suit:#2B4C7E;--a-suit2:#1f3860;--a-peci:#2a2a35;--a-flower:#C8412F;--a-leaf:#8fa58a;--a-gold:#c89b4a;--ph:linear-gradient(180deg,#e6dcc6,#cdbd9c)}
+body{font-size:14px}
+.app{background:linear-gradient(90deg,rgba(0,0,0,.14) 0 2px,transparent 2px 46px) 0 0/48px 100%,linear-gradient(180deg,#5a4131,#3b2a20)}
+h1,h2,h3,.hw{font-family:var(--f-disp);font-weight:600}
+.k{font:400 10.5px var(--f-body);letter-spacing:.2em;text-transform:uppercase}
+/* sampul: amplop */
+.cover .in{background:linear-gradient(90deg,rgba(0,0,0,.14) 0 2px,transparent 2px 46px) 0 0/48px 100%,linear-gradient(180deg,#5a4131,#3b2a20);display:flex;flex-direction:column;align-items:center;justify-content:center;perspective:1200px;transition:opacity .5s ease 1.9s}
+.opening .cover .in{opacity:0}
+.env{position:relative;width:86%;aspect-ratio:1.45;filter:drop-shadow(0 26px 30px rgba(0,0,0,.5))}
+.env .bk{position:absolute;inset:0;background:var(--air);border-radius:6px}.env .bk::after{content:"";position:absolute;inset:9px;background:#efe5cf;border-radius:2px}
+.env .lt{position:absolute;left:7%;right:7%;top:8%;height:84%;background:var(--card);border-radius:3px;padding:18px 14px;text-align:center;transition:transform 1.2s cubic-bezier(.4,0,.2,1) .7s;z-index:1;background-image:repeating-linear-gradient(transparent 0 23px,rgba(43,76,126,.15) 23px 24px)}
+.env .ft{position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,#f3ead6,#e6d9bd);clip-path:polygon(0 0,50% 52%,100% 0,100% 100%,0 100%);border-radius:6px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:9%}
+.env .fl{position:absolute;left:0;right:0;top:0;height:56%;z-index:3;background:linear-gradient(180deg,#efe5cf,#dccfb0);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:50% 0;transition:transform .7s ease .25s,z-index 0s .6s}
+.seal{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;z-index:4;border:0;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e0604c,var(--red) 55%,#8a2416);color:#f6d9b8;font:700 22px var(--f-disp);box-shadow:0 5px 12px rgba(0,0,0,.45),inset 0 0 0 5px rgba(0,0,0,.12);cursor:pointer;animation:beat 1.8s ease-in-out infinite;transition:.3s}
+@keyframes beat{50%{transform:scale(1.09)}}
+.opening .seal{animation:none;transform:scale(1.6);opacity:0}
+.opening .env .fl{transform:rotateX(180deg);z-index:0}
+.opening .env .lt{transform:translateY(-86%) scale(1.25)}
+.to{font:600 25px/1.1 var(--f-disp);color:var(--ink)}.to small{display:block;font:400 10px var(--f-body);letter-spacing:.2em;color:var(--muted)}
+.cover .hint{color:#e6d9bd;margin-top:26px;font-size:12px;letter-spacing:.12em}
+/* lembar surat */
+.sec{padding:26px 18px}
+.sheet{background:var(--card);padding:26px 22px 26px 34px;box-shadow:0 14px 30px rgba(0,0,0,.4);position:relative;background-image:linear-gradient(90deg,transparent 22px,rgba(200,65,47,.35) 22px 23px,transparent 23px),repeating-linear-gradient(transparent 0 27px,rgba(43,76,126,.14) 27px 28px);line-height:28px}
+.sheet.t1{transform:rotate(-1.2deg)}.sheet.t2{transform:rotate(1deg)}
+.sheet h2{font-size:38px;line-height:1.1}
+.sheet .hw{font-size:23px;line-height:28px;color:var(--blue)}
+.sign{font:700 40px/1.1 var(--f-disp);color:var(--blue);margin-top:10px}
+.pm{position:absolute;right:14px;top:14px;width:74px;height:74px;border:2px solid var(--red);border-radius:50%;color:var(--red);display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 8.5px/1.3 var(--f-body);letter-spacing:.08em;transform:rotate(14deg);opacity:.75;text-align:center}
+.pm b{font:700 17px var(--f-disp)}
+/* prangko */
+.stamps{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:6px}
+.stp{background:var(--card);background-clip:padding-box;border:7px dotted var(--card);padding:10px;text-align:center}
+.stp .ph{aspect-ratio:3/3.6}.stp h3{font-size:25px;line-height:1.05;margin-top:8px}.stp p{font-size:11px;line-height:1.45;color:var(--muted)}.stp small{display:block;font-size:9px;letter-spacing:.2em;color:var(--red)}
+.ttw{font:700 36px/1 var(--f-disp);color:#f3ead6;text-align:center;margin-bottom:14px}.subw{color:#d9cbb0;text-align:center;font-size:12px;margin:-8px 0 16px}
+/* kartu pos bolak-balik */
+.pc{perspective:1200px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.pc>div{position:relative;aspect-ratio:1.5;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.4,0,.2,1)}
+.pc.flip>div{transform:rotateY(180deg)}
+.pc .f,.pc .bk{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--card);box-shadow:0 14px 30px rgba(0,0,0,.4);overflow:hidden}
+.pc .f .ph{position:absolute;inset:8px;--ph:linear-gradient(180deg,#9fc3e6,#f2d2a8)}
+.pc .f h3{position:absolute;left:0;right:0;top:16px;text-align:center;font-size:34px;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.4);z-index:1}
+.pc .f small{position:absolute;right:16px;bottom:14px;background:var(--red);color:#fff;padding:3px 10px;font-size:10px;letter-spacing:.1em;z-index:1;animation:beat 1.8s infinite}
+.pc .bk{transform:rotateY(180deg);display:grid;grid-template-columns:1.1fr 1fr;gap:10px;padding:14px;font-size:11.5px;line-height:1.5}
+.pc .bk .l{border-right:1px solid var(--line);padding-right:8px}.pc .bk h4{font:700 22px/1 var(--f-disp);color:var(--blue);margin-bottom:2px}
+.pc .bk .r p{border-bottom:1px solid var(--line);padding:5px 0;font-size:11px}
+.acts{text-align:center;margin-top:16px}.acts .btn{background:#f3ead6;color:var(--ink)}.acts .btn.ghost{background:transparent;color:#f3ead6;box-shadow:inset 0 0 0 1px #f3ead6}
+.tg{background:#f1e3b8;padding:16px;font-size:13px;box-shadow:0 14px 30px rgba(0,0,0,.4);border-top:6px solid var(--blue)}
+.tg b{display:block;letter-spacing:.3em;font-size:11px;border-bottom:1px dashed var(--ink);padding-bottom:6px;margin-bottom:8px}
+.cd{margin-top:14px;max-width:none}.cd b{font:700 34px var(--f-disp)}.cd span{font-family:var(--f-body);font-size:9px}
+.snaps{position:relative;height:290px}
+.snaps .ph{position:absolute;width:52%;aspect-ratio:1;border:8px solid #fff;border-bottom-width:30px;box-shadow:0 10px 24px rgba(0,0,0,.4)}
+.snaps .ph:nth-child(1){left:2%;top:8px;transform:rotate(-7deg)}.snaps .ph:nth-child(2){right:2%;top:36px;transform:rotate(6deg)}.snaps .ph:nth-child(3){left:24%;top:120px;transform:rotate(-2deg)}
+.bank b{font:700 30px var(--f-disp)}
+#plane{position:fixed;left:-60px;top:60%;width:54px;height:54px;z-index:90;pointer-events:none;color:#fff;opacity:0}
+#plane.go{animation:pfly 1.6s ease-in forwards}
+@keyframes pfly{0%{opacity:1;transform:translate(0,0) rotate(-10deg)}100%{opacity:1;transform:translate(120vw,-70vh) rotate(-28deg)}}
+</style></head>
+<body class="locked">
+<svg id="plane" viewBox="0 0 54 54"><path fill="currentColor" d="M2 26L52 4 36 50 26 32z"/><path fill="#cfd8e6" d="M26 32L52 4 22 28z"/></svg>
+<div class="cover"><div class="in">
+ <div class="env"><div class="bk"></div>
+  <div class="lt"><p class="k">Undangan Pernikahan</p><p class="hw" style="font-size:34px;color:var(--blue);line-height:1.1;margin-top:10px">Hafiz &amp; Zahra</p></div>
+  <div class="ft"><p class="to"><small>KEPADA YTH.</small><span class="guest">Tamu Undangan</span></p></div>
+  <div class="fl"></div><button class="seal" type="button" data-open aria-label="Buka surat">H&amp;Z</button></div>
+ <p class="hint">KETUK SEGEL UNTUK MEMBUKA SURAT</p>
+</div></div>
+<div class="app">
+ <section class="sec" style="padding-top:40px">
+  <div class="sheet t1 rv"><div class="pm">POS BAHAGIA<b>14·10·28</b>SUMBAWA</div>
+   <p class="k">Sumbawa Besar, 2028</p>
+   <h2 style="margin-top:18px">Kepada Yth.<br><span class="guest" style="color:var(--blue)">Tamu Undangan</span>,</h2>
+   <p class="hw" style="margin-top:14px;min-height:196px" data-typed>Lewat surat ini kami ingin berbagi kabar bahagia. Setelah perjalanan panjang, kami memutuskan untuk melangkah bersama ke pelaminan. Besar harapan kami Anda berkenan hadir dan memberi doa restu.</p>
+   <p style="margin-top:8px">Salam hangat,</p><p class="sign">Hafiz &amp; Zahra</p></div>
+ </section>
+ <section class="sec">
+  <h2 class="ttw rv">Prangko Mempelai</h2>
+  <div class="stamps"><div class="stp rv" data-rv="s"><div class="ph" data-lb><svg><use href="#c-groom"/></svg></div><small>REPUBLIK CINTA · 2028</small><h3>Hafiz</h3><p>Muhammad Hafiz<br>Putra Bpk. Salim &amp; Ibu Aminah</p></div>
+   <div class="stp rv d2" data-rv="s"><div class="ph" data-lb><svg><use href="#c-bride"/></svg></div><small>REPUBLIK CINTA · 2028</small><h3>Zahra</h3><p>Fatimah Az-Zahra<br>Putri Bpk. Idris &amp; Ibu Halimah</p></div></div>
+ </section>
+ <section class="sec">
+  <h2 class="ttw rv">Kartu Pos Acara</h2><p class="subw rv">Ketuk kartu pos untuk membaliknya</p>
+  <div class="pc rv" id="pc"><div>
+   <div class="f"><div class="ph"><svg><use href="#c-back"/></svg></div><h3>Salam dari Pelaminan!</h3><small>BALIK ↻</small></div>
+   <div class="bk"><div class="l"><h4>Akad Nikah</h4>Sabtu, 14 Okt 2028<br>08.00 WITA<br>Masjid Agung Contoh<h4 style="margin-top:8px">Resepsi</h4>11.00 WITA – selesai<br>Gedung Serbaguna Contoh</div>
+    <div class="r"><div style="width:46px;height:54px;margin-left:auto;border:2px dashed var(--red);color:var(--red);font-size:8px;display:flex;align-items:center;justify-content:center;text-align:center">POS<br>2028</div><p style="margin-top:8px">Kepada:</p><p class="guest">Tamu Undangan</p><p>di Tempat</p></div></div>
+  </div></div>
+  <p class="acts rv"><a class="btn sm" data-map>Lihat Lokasi</a> <a class="btn ghost sm" data-cal>Simpan Tanggal</a></p>
+ </section>
+ <section class="sec">
+  <div class="tg rv" data-rv="f"><b>TELEGRAM KILAT</b>KAMI SEGERA MENIKAH <i>STOP</i> HARAP HADIR <i>STOP</i> BAWA DOA RESTU <i>STOP</i> WAKTU TERSISA:<div class="cd" data-cd></div></div>
+ </section>
+ <section class="sec"><h2 class="ttw rv">Foto Kiriman</h2>
+  <div class="snaps rv"><div class="ph" data-lb><svg><use href="#c-pair"/></svg></div><div class="ph" data-lb style="--ph:linear-gradient(180deg,#dfe4d2,#b9c3a3)"><svg><use href="#c-bride"/></svg></div><div class="ph" data-lb style="--ph:linear-gradient(180deg,#f0dcc8,#dcb894)"><svg><use href="#c-groom"/></svg></div></div>
+ </section>
+ <section class="sec"><h2 class="ttw rv">Wesel Pos</h2><p class="subw rv">Titip tanda kasih untuk kedua mempelai</p><div id="kado"></div></section>
+ <section class="sec"><h2 class="ttw rv">Balas Surat Kami</h2>
+  <div class="sheet t2 rv"><p class="hw">Tulis balasan Anda di sini:</p><div id="ucapan" style="margin-top:10px;line-height:1.6"></div></div>
+ </section>
+ <section class="sec c" style="padding-bottom:50px"><div class="pm rv" data-rv="z" style="position:relative;inset:auto;margin:0 auto 14px;width:110px;height:110px;font-size:10px;color:#f3ead6;border-color:#f3ead6;opacity:.9">TERIMA<b style="font-size:26px">KASIH</b>2028</div><p class="hw rv" style="font-size:34px;color:#f3ead6;line-height:1.1">Sampai jumpa<br>di hari bahagia kami</p><p class="k rv" style="color:#d9cbb0;margin-top:12px">Hafiz &amp; Zahra</p></section>
+</div>
+<script src="art.js"></script><script src="core.js"></script>
+<script>
+Inv.init({slug:"surat",name:"Surat Cinta",couple:["Muhammad Hafiz","Fatimah Az-Zahra"],date:"2028-10-14T08:00:00+08:00",music:"piano",openDelay:2400,title:"Pernikahan Hafiz & Zahra",colors:["#C8412F","#2B4C7E","#F6EEDD"]});
+document.getElementById("pc").addEventListener("click",e=>e.currentTarget.classList.toggle("flip"));
+Inv.gifts("#kado");
+Inv.wishes("#ucapan",{btn:"Kirim Balasan ✈",onSend(){const p=document.getElementById("plane");p.classList.remove("go");void p.offsetWidth;p.classList.add("go");}});
+</script>
+</body></html>

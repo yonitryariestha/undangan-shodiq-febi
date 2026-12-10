@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rama & Hana · Tema Sakura</title><meta name="robots" content="noindex"><meta name="theme-color" content="#FBE9EC">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="core.css">
+<style>
+:root{--page:#e9c7ce;--bg:#FFF8F6;--ink:#5a3d44;--muted:#a58891;--acc:#B4536A;--card:#fff;--line:#f3d9de;--f-disp:"Parisienne",cursive;--f-body:"Lora",serif;--r:20px;--pink:#E8A0B0;--blush:#FBE9EC;
+ --a-hijab:#fdeef0;--a-hijab2:#f0c9d1;--a-dress:#fff;--a-suit:#7d6b73;--a-suit2:#695860;--a-peci:#4c3d43;--a-flower:#E8A0B0;--a-leaf:#b9c9a6;--a-gold:#e0b7a0;--ph:linear-gradient(180deg,#fbe1e6,#f3c3cd)}
+.k{font:500 10.5px var(--f-body);letter-spacing:.36em;text-transform:uppercase;color:var(--acc)}
+h1,h2,h3{font-family:var(--f-disp);font-weight:400;color:var(--acc)}
+.br{position:absolute;top:0;right:0;width:310px;height:300px;pointer-events:none;overflow:visible}
+.br.l{right:auto;left:0;transform:scaleX(-1)}
+.br.s{width:200px;height:194px}
+.br path{fill:none;stroke:#6B4A3F;stroke-linecap:round}
+.fl{transform:scale(0);transform-box:fill-box;transform-origin:center;transition:transform .9s cubic-bezier(.3,1.5,.5,1)}
+.bloom .fl,.in .fl,.in~.br .fl{transform:scale(1)}
+#petals{position:fixed;inset:0;width:100%;height:100%;z-index:85;pointer-events:none}
+.cover .in{background:linear-gradient(180deg,var(--blush),#fff8f6 55%,#fbdfe5);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 26px 30px;transition:opacity 1s ease .4s,filter 1s ease .4s,transform 1.4s ease .2s}
+.opening .cover .in{opacity:0;filter:blur(14px);transform:scale(1.12)}
+.cover h1{font-size:clamp(60px,18vw,76px);line-height:1}.cover h1 i{display:block;font-size:.55em;color:var(--pink)}
+.cover .g{font:italic 500 21px var(--f-body);margin:4px 0 18px}
+.hero{min-height:100svh;text-align:center;padding:200px 24px 0;overflow:hidden;background:linear-gradient(180deg,var(--blush),var(--bg))}
+.disc{position:relative;width:76%;aspect-ratio:1;margin:26px auto 0;border-radius:50%;background:radial-gradient(circle at 50% 35%,#fff,#f8cfd8);box-shadow:0 0 0 14px rgba(232,160,176,.18),0 0 0 30px rgba(232,160,176,.1)}
+.disc .ph{position:absolute;inset:0;border-radius:50%;background:none}
+.hero h2{font-size:64px;line-height:1}.hero h2 i{font-size:.6em;color:var(--pink)}
+.tt{text-align:center;font-size:44px;line-height:1.1}
+.lead{max-width:330px;margin:10px auto 0;text-align:center;color:#8a6b74;font-style:italic}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px;text-align:center}
+.duo .ph{aspect-ratio:1;border-radius:50%;border:6px solid #fff;box-shadow:0 10px 26px rgba(180,83,106,.2)}
+.duo h3{font-size:34px;margin-top:8px;line-height:1.1}.duo b{font:600 13.5px var(--f-body);display:block}.duo p{font-size:12.5px;color:var(--muted);line-height:1.5}
+.soft{background:var(--blush)}
+.evc{background:#fff;border-radius:26px;padding:26px 20px;margin-top:18px;text-align:center;box-shadow:0 14px 34px rgba(180,83,106,.14)}
+.evc h3{font-size:38px;line-height:1.1}.evc b{display:block;font:600 12px var(--f-body);letter-spacing:.2em;color:var(--pink);margin:2px 0 8px}.evc p{font-size:14px;color:#8a6b74}
+.cd{margin-top:32px}.cd div{background:#fff;border-radius:18px;padding:12px 0 8px;box-shadow:0 8px 20px rgba(180,83,106,.12)}.cd b{font:400 34px var(--f-disp);color:var(--acc)}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}.gal .ph{aspect-ratio:1;border-radius:50% 50% 18px 50%}.gal .ph:nth-child(2){border-radius:50% 50% 50% 18px}.gal .ph:nth-child(3){border-radius:50% 18px 50% 50%}.gal .ph:nth-child(4){border-radius:18px 50% 50% 50%}
+.hint{font:italic 400 12px var(--f-body);color:var(--muted);text-align:center;margin-top:14px}
+</style></head>
+<body class="locked">
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="sk" viewBox="-12 -12 24 24"><g fill="#F6B9C6"><ellipse rx="4.6" ry="7" cy="-6"/><ellipse rx="4.6" ry="7" cy="-6" transform="rotate(72)"/><ellipse rx="4.6" ry="7" cy="-6" transform="rotate(144)"/><ellipse rx="4.6" ry="7" cy="-6" transform="rotate(216)"/><ellipse rx="4.6" ry="7" cy="-6" transform="rotate(288)"/></g><circle r="2.6" fill="#B4536A"/><circle r="1" fill="#ffe9a8"/></symbol></defs></svg>
+<canvas id="petals"></canvas>
+<div class="cover"><div class="in">
+ <svg class="br bloom" viewBox="0 0 310 300"></svg>
+ <p class="k">The Wedding of</p><h1>Rama<i>&amp;</i>Hana</h1>
+ <p class="k" style="margin-top:22px;color:var(--muted)">Kepada Yth.</p><p class="g guest">Tamu Undangan</p>
+ <button class="btn" type="button" data-open>Buka Undangan</button>
+</div></div>
+<div class="app">
+ <section class="hero">
+  <svg class="br bloom" viewBox="0 0 310 300"></svg>
+  <p class="k rv">Kami Menikah</p><h2 class="rv">Rama <i>&amp;</i> Hana</h2><p class="k rv" style="margin-top:8px;color:var(--ink)">Minggu · 9 Januari 2028</p>
+  <div class="disc rv" data-rv="z"><div class="ph" data-lb><svg><use href="#c-pair"/></svg></div></div>
+  <p class="hint">Sentuh layar di mana saja untuk menabur kelopak</p>
+ </section>
+ <section class="pad">
+  <h2 class="tt rv">Mempelai</h2>
+  <p class="lead rv">Dengan penuh rasa syukur, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu.</p>
+  <div class="duo">
+   <div class="rv" data-rv="l"><div class="ph" data-lb><svg><use href="#c-groom"/></svg></div><h3>Rama</h3><b>Rama Adiputra</b><p>Putra Bapak Wijaya<br>&amp; Ibu Ratna</p></div>
+   <div class="rv d2" data-rv="r"><div class="ph" data-lb><svg><use href="#c-bride"/></svg></div><h3>Hana</h3><b>Hana Safitri</b><p>Putri Bapak Darmawan<br>&amp; Ibu Yanti</p></div>
+  </div>
+ </section>
+ <section class="pad soft" style="overflow:hidden">
+  <svg class="br l s" viewBox="0 0 310 300" style="opacity:.9"></svg>
+  <p class="k c rv" style="margin-top:120px">Save the Date</p><h2 class="tt rv">Rangkaian Acara</h2>
+  <div class="evc rv"><h3>Akad Nikah</h3><b>09.00 WITA</b><p>Minggu, 9 Januari 2028<br>Kediaman Mempelai Wanita, Jl. Seruni No. 4</p></div>
+  <div class="evc rv"><h3>Resepsi</h3><b>11.00 WITA – SELESAI</b><p>Minggu, 9 Januari 2028<br>Taman Serbaguna Contoh, Jl. Seruni No. 18</p><p style="margin-top:14px"><a class="btn sm" data-map>Lihat Lokasi</a> <a class="btn ghost sm" data-cal>Kalender</a></p></div>
+  <div class="cd rv" data-cd></div>
+ </section>
+ <section class="pad"><h2 class="tt rv">Galeri</h2>
+  <div class="gal"><div class="ph rv" data-rv="z" data-lb><svg><use href="#c-back"/></svg></div><div class="ph rv d1" data-rv="z" data-lb><svg><use href="#c-bride"/></svg></div><div class="ph rv" data-rv="z" data-lb><svg><use href="#c-groom"/></svg></div><div class="ph rv d1" data-rv="z" data-lb><svg><use href="#c-pair"/></svg></div></div>
+ </section>
+ <section class="pad soft"><h2 class="tt rv">Amplop Digital</h2><p class="lead rv">Doa restu Anda adalah hadiah terindah bagi kami.</p><div id="kado" style="margin-top:14px"></div></section>
+ <section class="pad"><h2 class="tt rv">Ucapan &amp; Doa</h2><div id="ucapan" class="rv" style="margin-top:22px"></div></section>
+ <section class="pad soft" style="text-align:center;overflow:hidden;padding-top:190px"><svg class="br s bloom" viewBox="0 0 310 300"></svg><h2 class="rv" style="font-size:60px;line-height:1">Terima Kasih</h2><p class="lead rv">Kehadiran dan doa restu Anda adalah kebahagiaan bagi kami.</p><p class="k rv" style="margin-top:16px">Rama &amp; Hana</p></section>
+</div>
+<script src="art.js"></script><script src="core.js"></script>
+<script>
+/* dahan + bunga yang mekar */
+(function(){const F=[[262,58,1.3],[228,92,1],[196,70,.9],[170,118,1.2],[140,96,.8],[118,150,1.1],[88,132,.9],[70,184,1],[204,136,.8],[244,128,.9],[282,100,.8],[150,60,.7],[96,206,.7],[46,160,.8]];
+ document.querySelectorAll(".br").forEach(s=>{s.innerHTML='<path stroke-width="5" d="M320 20C250 40 190 80 140 130S70 190 40 230"/><path stroke-width="3" d="M210 82c-10-26-30-34-56-36M150 122c30 6 60 2 96-2M96 168c-4 22 0 34 2 46M258 52c10 20 22 34 30 54"/>'+F.map((f,i)=>'<use class="fl" href="#sk" x="'+(f[0]-12*f[2])+'" y="'+(f[1]-12*f[2])+'" width="'+24*f[2]+'" height="'+24*f[2]+'" style="transition-delay:'+(.2+i*.09)+'s"/>').join("");});})();
+Inv.init({slug:"sakura",name:"Sakura",couple:["Rama Adiputra","Hana Safitri"],date:"2028-01-09T09:00:00+08:00",music:"musicbox",openDelay:1500,title:"Pernikahan Rama & Hana",colors:["#F6B9C6","#E8A0B0","#fff","#B4536A"],
+ onOpen(){for(let i=0;i<5;i++)setTimeout(()=>P.burst(Math.random()*innerWidth,Math.random()*innerHeight*.6,14),i*160);}});
+const P=Inv.fx("#petals",{type:"petal",colors:["#F6B9C6","#fbd3db","#E8A0B0","#fff"],n:16,size:8,speed:.9});
+addEventListener("pointerdown",e=>{if(document.body.classList.contains("opened"))P.burst(e.clientX,e.clientY,8);},{passive:true});
+/* dahan di bagian tengah mekar saat terlihat */
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("bloom");o.unobserve(e.target);}}),{threshold:.3}).observe(document.querySelector(".br.l"));
+Inv.gifts("#kado");Inv.wishes("#ucapan");
+</script>
+</body></html>

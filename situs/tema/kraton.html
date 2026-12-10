@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bagas & Laras · Tema Kraton</title><meta name="robots" content="noindex"><meta name="theme-color" content="#3A1D12">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="core.css">
+<style>
+:root{--page:#1f0c0d;--bg:#FBF6EC;--ink:#3A2A24;--muted:#8C786C;--acc:#7A1F23;--card:#fff;--line:#eadbc9;--f-disp:"Italiana",serif;--f-body:"Jost",sans-serif;--gold:#C9A24E;--goldl:#EBD49B;--mar:#5A171B;
+ --kw:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%23D4AD55' stroke-opacity='.45'%3E%3Cellipse cx='20' cy='10' rx='5.5' ry='8.5'/%3E%3Cellipse cx='20' cy='30' rx='5.5' ry='8.5'/%3E%3Cellipse cx='10' cy='20' rx='8.5' ry='5.5'/%3E%3Cellipse cx='30' cy='20' rx='8.5' ry='5.5'/%3E%3C/g%3E%3C/svg%3E");
+ --tp:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='22'%3E%3Cpath d='M0 0h28L14 22z' fill='%235A171B'/%3E%3Cpath d='M7 0h14l-7 11z' fill='%23C9A24E'/%3E%3C/svg%3E");
+ --a-hijab:#f1e4c8;--a-hijab2:#dcc79d;--a-dress:#7A1F23;--a-suit:#241a18;--a-suit2:#4a3220;--a-peci:#6b4423;--a-flower:#fff;--a-leaf:#C9A24E;--a-gold:#C9A24E;--ph:linear-gradient(180deg,#8a2a2e,#4A1215)}
+.script{font-family:"Pinyon Script",cursive}
+.k{font:400 10.5px var(--f-body);letter-spacing:.4em;text-transform:uppercase}
+/* sampul = pintu gebyok */
+.cover{perspective:1300px;background:#fbe9c9}
+.cover .in{background:radial-gradient(circle at 50% 50%,#fff6dd,#e9c98f);display:flex;transform-style:preserve-3d;overflow:visible}
+.door{flex:1;background:linear-gradient(90deg,#3A1D12,#5A321F 45%,#46261A);box-shadow:inset 0 0 0 6px #2A140C,inset 0 0 0 8px #B8903F;padding:20px 14px;display:flex;flex-direction:column;gap:12px;transition:transform 1.5s cubic-bezier(.65,0,.25,1) .25s;backface-visibility:hidden}
+.door.l{transform-origin:0 50%}.door.r{transform-origin:100% 50%}
+.door b{display:block;border:2px solid #B8903F;box-shadow:inset 0 0 0 4px #3A1D12,inset 0 0 0 5px rgba(212,173,85,.5);background:#4E2A1B var(--kw) center/40px}
+.door b:nth-child(1){height:13%}.door b:nth-child(2){flex:1}.door b:nth-child(3){height:16%}
+.opening .door.l{transform:rotateY(-108deg)}.opening .door.r{transform:rotateY(108deg)}
+.plq{position:absolute;left:50%;top:50%;z-index:3;transform:translate(-50%,-50%);width:78%;background:linear-gradient(160deg,#5A171B,#2c0b0d);border:2px solid var(--gold);box-shadow:0 0 0 5px #2A140C,0 0 0 7px var(--gold),0 20px 50px rgba(0,0,0,.6);color:#fff;text-align:center;padding:26px 16px 24px;transition:.5s}
+.opening .plq{opacity:0;transform:translate(-50%,-50%) scale(1.25)}
+.plq svg{width:44px;height:60px;margin:0 auto 6px;color:var(--gold);animation:sway 5s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes sway{50%{transform:rotate(3deg)}0%,100%{transform:rotate(-3deg)}}
+.plq h1{font:400 38px/1.05 var(--f-disp);letter-spacing:.04em;text-transform:uppercase}.plq h1 i{font:400 .6em "Pinyon Script";text-transform:none;color:var(--goldl);margin:0 6px}
+.plq .g{font:500 19px var(--f-body);margin:2px 0 14px}.plq .btn{background:linear-gradient(135deg,#F3DFA6,#C9A24E);color:#3A1A10}
+/* pembuka */
+.hero{min-height:100svh;background:linear-gradient(180deg,#2c0b0d,var(--mar)) ;color:#fff;text-align:center;padding:12vh 24px 0;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:var(--kw);opacity:.35}
+.hero>*{position:relative}
+.gn{width:230px;height:312px;margin:6px auto -40px;color:var(--gold);opacity:.9;transform-origin:50% 100%;animation:sway 7s ease-in-out infinite;translate:calc(var(--tx,0)*8px) 0;filter:drop-shadow(0 0 30px rgba(201,162,78,.35))}
+.hero h2{font:400 clamp(40px,12vw,52px)/1.05 var(--f-disp);text-transform:uppercase;letter-spacing:.05em;background:linear-gradient(100deg,#fff 20%,#F3DFA6 40%,#fff 60%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s ease-in-out infinite}
+@keyframes shine{0%{background-position:100% 0}60%,100%{background-position:-50% 0}}
+.hero h2 i{font:400 .7em "Pinyon Script";text-transform:none;-webkit-text-fill-color:var(--goldl)}
+.tump{height:22px;background:var(--tp) repeat-x}
+.tt{text-align:center}.tt .script{display:block;font-size:44px;line-height:1;color:var(--acc)}.tt .k{display:block;margin-top:4px}
+.dark .tt .script{color:var(--goldl)}
+.lead{max-width:330px;margin:12px auto 0;text-align:center;color:var(--muted)}
+.cp{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;margin-top:30px}
+.cp.r{grid-template-columns:1fr 120px;text-align:right}.cp.r .fr{order:2}
+.fr{padding:5px;background:linear-gradient(135deg,#F3DFA6,#C9A24E,#8E6824);border-radius:999px 999px 10px 10px}
+.fr .ph{aspect-ratio:3/4.2;border-radius:999px 999px 6px 6px}
+.cp .script{font-size:40px;line-height:1;color:var(--acc)}.cp h3{font:400 20px var(--f-disp);letter-spacing:.03em}.cp p{font-size:13px;color:var(--muted)}
+.dark{background:linear-gradient(180deg,#2c0b0d,var(--mar));color:#F5E9DD}.dark .lead{color:#E6D3C4}
+.evc{background:#fff;color:var(--ink);border-radius:4px;margin-top:22px;text-align:center;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.evc .tump{transform:none}.evc div{padding:10px 18px 24px}
+.evc h3{font:400 28px var(--f-disp);color:var(--acc);text-transform:uppercase;letter-spacing:.06em}.evc b{display:block;font:500 12px var(--f-body);letter-spacing:.22em;color:var(--gold);margin:4px 0 8px}.evc p{font-size:14px;color:var(--muted)}
+.cd{margin-top:34px}.cd b{font-size:38px;color:var(--goldl)}
+.tl{margin-top:26px;border-left:1px solid var(--gold);padding-left:22px}
+.tl div{position:relative;padding-bottom:22px}.tl div::before{content:"";position:absolute;left:-28px;top:6px;width:11px;height:11px;background:var(--acc);transform:rotate(45deg);box-shadow:0 0 0 3px var(--bg),0 0 0 4px var(--gold)}
+.tl small{letter-spacing:.3em;font-size:10px;color:var(--gold)}.tl h3{font:400 22px var(--f-disp);color:var(--acc)}.tl p{font-size:14px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:24px}.gal .ph{aspect-ratio:3/4;border-radius:4px;box-shadow:inset 0 0 0 1px var(--gold)}.gal .ph:first-child{grid-column:span 2;aspect-ratio:4/3}
+</style></head>
+<body class="locked">
+<svg width="0" height="0" style="position:absolute"><symbol id="gn" viewBox="0 0 100 136"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M50 4C56 18 70 40 80 62 90 84 92 108 84 128L16 128C8 108 10 84 20 62 30 40 44 18 50 4Z"/><path d="M34 121V109H66V121M30 109L50 98 70 109M50 109V121M50 98V24"/><path d="M50 88C42 86 30 82 26 72 23 64 30 60 34 64 37 67 34 71 31 69M50 88C58 86 70 82 74 72 77 64 70 60 66 64 63 67 66 71 69 69M50 70C44 66 36 60 34 50 33 43 39 41 42 45 44 48 41 51 39 49M50 70C56 66 64 60 66 50 67 43 61 41 58 45 56 48 59 51 61 49M50 52C46 48 42 42 42 34 42 29 46 28 48 31M50 52C54 48 58 42 58 34 58 29 54 28 52 31"/></g></symbol></svg>
+<div class="cover"><div class="in">
+ <div class="door l"><b></b><b></b><b></b></div><div class="door r"><b></b><b></b><b></b></div>
+ <div class="plq"><svg><use href="#gn"/></svg><p class="k" style="color:var(--goldl)">Pawiwahan</p><h1>Bagas<i>&amp;</i>Laras</h1><p class="k" style="margin-top:14px;opacity:.8">Kepada Yth.</p><p class="g guest">Tamu Undangan</p><button class="btn" type="button" data-open>Buka Gapura</button></div>
+</div></div>
+<div class="app">
+ <section class="hero">
+  <p class="k rv" style="color:var(--goldl)">The Wedding of</p>
+  <svg class="gn"><use href="#gn"/></svg>
+  <h2 class="rv">Bagas <i>&amp;</i> Laras</h2>
+  <p class="k rv" style="margin:14px 0 40px">Minggu · 14 Maret 2027</p>
+  <canvas class="fx" id="fx"></canvas>
+ </section>
+ <div class="tump"></div>
+ <section class="pad" style="background:var(--bg) var(--kw);background-blend-mode:luminosity">
+  <div class="tt rv"><span class="script">Mempelai</span><span class="k">Bride &amp; Groom</span></div>
+  <p class="lead rv">Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami.</p>
+  <div class="cp rv" data-rv="l"><div class="fr"><div class="ph" data-lb><svg><use href="#c-groom"/></svg></div></div><div><p class="script">Bagas</p><h3>Bagas Wicaksono, S.T.</h3><p>Putra Bapak Sutrisno<br>&amp; Ibu Sri Wahyuni</p></div></div>
+  <div class="cp r rv" data-rv="r"><div class="fr"><div class="ph" data-lb><svg><use href="#c-bride"/></svg></div></div><div><p class="script">Laras</p><h3>Larasati Ayuningtyas</h3><p>Putri Bapak Hadi Prayitno<br>&amp; Ibu Kartini</p></div></div>
+ </section>
+ <section class="pad dark">
+  <div class="tt rv"><span class="script">Rangkaian</span><span class="k">Acara</span></div>
+  <div class="evc rv" data-rv="f"><div class="tump"></div><div><h3>Akad Nikah</h3><b>08.00 – 10.00 WIB</b><p>Minggu, 14 Maret 2027<br>Kediaman Mempelai Wanita, Jl. Kenari No. 7</p></div></div>
+  <div class="evc rv" data-rv="f"><div class="tump"></div><div><h3>Resepsi</h3><b>11.00 WIB – SELESAI</b><p>Minggu, 14 Maret 2027<br>Pendopo Agung Contoh, Jl. Kenari No. 21</p><p style="margin-top:14px"><a class="btn sm" data-map>Lihat Lokasi</a> <a class="btn ghost sm" data-cal>Kalender</a></p></div></div>
+  <div class="cd rv" data-cd></div>
+ </section>
+ <div class="tump" style="transform:none"></div>
+ <section class="pad">
+  <div class="tt rv"><span class="script">Kisah</span><span class="k">Perjalanan Kami</span></div>
+  <div class="tl"><div class="rv"><small>2022</small><h3>Awal Bertemu</h3><p>Dipertemukan di tempat kerja, berawal dari rekan satu tim.</p></div><div class="rv"><small>2025</small><h3>Lamaran</h3><p>Niat baik disampaikan kepada keluarga, dan disambut dengan restu.</p></div><div class="rv"><small>2027</small><h3>Pernikahan</h3><p>Kami mengikat janji suci untuk bersama selamanya.</p></div></div>
+  <div class="gal"><div class="ph rv" data-lb><svg><use href="#c-pair"/></svg></div><div class="ph rv" data-lb><svg><use href="#c-back"/></svg></div><div class="ph rv d1" data-lb><svg><use href="#c-bride"/></svg></div></div>
+ </section>
+ <section class="pad dark"><div class="tt rv"><span class="script">Amplop</span><span class="k">Digital</span></div><p class="lead rv">Doa restu Anda merupakan karunia yang sangat berarti bagi kami.</p><div id="kado" style="margin-top:14px"></div></section>
+ <section class="pad"><div class="tt rv"><span class="script">Ucapan</span><span class="k">&amp; Kehadiran</span></div><div id="ucapan" class="rv" style="margin-top:22px"></div></section>
+ <section class="pad dark" style="text-align:center"><svg class="gn rv" style="width:90px;height:122px;margin-bottom:10px"><use href="#gn"/></svg><div class="tt rv"><span class="script">Matur Nuwun</span></div><p class="lead rv">Merupakan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p><p class="rv" style="font:400 30px var(--f-disp);letter-spacing:.06em;margin-top:18px">BAGAS &amp; LARAS</p></section>
+</div>
+<script src="art.js"></script><script src="core.js"></script>
+<script>
+Inv.init({slug:"kraton",name:"Kraton",couple:["Bagas Wicaksono","Larasati Ayuningtyas"],date:"2027-03-14T08:00:00+07:00",music:"gamelan",openDelay:1900,tilt:true,title:"Pernikahan Bagas & Laras",colors:["#EBD49B","#C9A24E","#fff","#9B3A35"]});
+Inv.fx("#fx",{type:"spark",colors:["#F3DFA6","#fff"],n:26,size:9,speed:.7});
+Inv.gifts("#kado");Inv.wishes("#ucapan");
+</script>
+</body></html>

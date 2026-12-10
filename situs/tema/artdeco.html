@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Reza & Citra · Tema Gatsby Emas</title><meta name="robots" content="noindex"><meta name="theme-color" content="#08111d">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="core.css">
+<style>
+:root{--page:#050b14;--bg:#0E1A2B;--ink:#F3E7C9;--muted:#b9ae90;--acc:#D6B36A;--on-acc:#0E1A2B;--card:#13233a;--line:rgba(214,179,106,.45);--field:rgba(255,255,255,.06);--f-disp:"Poiret One",sans-serif;--f-body:"Jost",sans-serif;--r:0px;--r-btn:0px;--gold:#D6B36A;--deep:#08111d;
+ --fan:radial-gradient(circle at 50% 100%,transparent 0 11px,rgba(214,179,106,.4) 11px 12px,transparent 12px 16px,rgba(214,179,106,.3) 16px 17px,transparent 17px 21px,rgba(214,179,106,.22) 21px 22px,transparent 22px) 0 0/44px 22px;
+ --a-hijab:#F3E7C9;--a-hijab2:#D6B36A;--a-dress:#F3E7C9;--a-suit:#08111d;--a-suit2:#050b14;--a-peci:#08111d;--a-flower:#D6B36A;--a-leaf:#F3E7C9;--a-gold:#D6B36A;--ph:linear-gradient(180deg,#1d3352,#0b1626)}
+.g1{background:linear-gradient(100deg,#b8934a,#fff1c9 calc(50% + var(--tx,0)*30%),#b8934a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.k{font:400 10.5px var(--f-body);letter-spacing:.44em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:var(--f-disp);font-weight:400;text-transform:uppercase;letter-spacing:.14em}
+/* sampul: gerbang art deco */
+.cover .in{background:#fff7de;display:flex}
+.gate{flex:1;background:var(--fan),linear-gradient(180deg,var(--bg),var(--deep));transition:transform 1.4s cubic-bezier(.7,0,.2,1) .2s;position:relative}
+.gate.l{border-right:3px double var(--gold)}.gate.r{border-left:3px double var(--gold)}
+.gate::before{content:"";position:absolute;inset:14px;border:1px solid var(--gold);opacity:.6}
+.gate.l::before{right:6px}.gate.r::before{left:6px}
+.opening .gate.l{transform:translateX(-101%)}.opening .gate.r{transform:translateX(101%)}
+.emb{position:absolute;left:50%;top:50%;width:300px;max-width:84%;transform:translate(-50%,-50%);background:var(--deep);color:var(--ink);text-align:center;padding:44px 22px 34px;clip-path:polygon(50% 0,100% 12%,100% 88%,50% 100%,0 88%,0 12%);transition:.5s}
+.emb::before{content:"";position:absolute;inset:5px;clip-path:polygon(50% 0,100% 12%,100% 88%,50% 100%,0 88%,0 12%);background:linear-gradient(160deg,#fff1c9,#b8934a);z-index:-1}
+.emb::after{content:"";position:absolute;inset:7px;clip-path:polygon(50% 0,100% 12%,100% 88%,50% 100%,0 88%,0 12%);background:var(--fan),var(--deep);z-index:-1}
+.opening .emb{opacity:0;transform:translate(-50%,-50%) scale(.7)}
+.emb h1{font-size:34px;line-height:1.2;margin:8px 0}
+.emb .g{font:500 18px var(--f-body);margin:2px 0 14px}
+.btn{font-family:var(--f-body);letter-spacing:.2em;text-transform:uppercase;font-size:11.5px}
+/* pembuka */
+.hero{height:100svh;min-height:640px;overflow:hidden;text-align:center;padding-top:10vh;background:linear-gradient(180deg,var(--deep),var(--bg))}
+.burst{position:absolute;left:50%;bottom:-30vw;width:240vw;height:240vw;max-width:1100px;max-height:1100px;transform:translateX(-50%);border-radius:50%;background:repeating-conic-gradient(rgba(214,179,106,.22) 0 3deg,transparent 3deg 10deg);animation:rot 80s linear infinite;-webkit-mask:radial-gradient(circle,#000 20%,transparent 68%);mask:radial-gradient(circle,#000 20%,transparent 68%)}
+@keyframes rot{to{transform:translateX(-50%) rotate(360deg)}}
+.hero h2{font-size:clamp(40px,12.5vw,56px);line-height:1.15;position:relative}
+.frame{position:absolute;left:50%;bottom:0;width:66%;height:50%;transform:translateX(-50%);padding:4px;background:linear-gradient(160deg,#fff1c9,#b8934a);clip-path:polygon(0 100%,0 22%,12% 22%,12% 11%,26% 11%,26% 0,74% 0,74% 11%,88% 11%,88% 22%,100% 22%,100% 100%)}
+.frame .ph{height:100%;clip-path:polygon(0 100%,0 22%,12% 22%,12% 11%,26% 11%,26% 0,74% 0,74% 11%,88% 11%,88% 22%,100% 22%,100% 100%)}
+.lights{height:12px;background:radial-gradient(circle,#ffe9a8 2.4px,transparent 3px) 0 50%/18px 12px;animation:chase .5s steps(1) infinite;filter:drop-shadow(0 0 4px #ffd978)}
+@keyframes chase{50%{background-position:9px 50%}}
+.dv{display:flex;align-items:center;justify-content:center;gap:10px;color:var(--gold);margin:8px 0 0}
+.dv::before,.dv::after{content:"";width:60px;height:1px;background:currentColor}
+.dv i{width:8px;height:8px;background:currentColor;transform:rotate(45deg)}
+.tt{font-size:30px;text-align:center;margin-top:6px}
+.lead{max-width:330px;margin:14px auto 0;text-align:center;color:var(--muted)}
+.fanbg{background:var(--fan),var(--deep)}
+.cream{background:#F3E7C9;color:#1a2a44;--ink:#1a2a44;--muted:#6d6a5c;--card:#fffaf0;--field:#fffaf0;--line:#c9b98a}.cream .k{color:#9a7a34}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px;text-align:center}
+.oc{padding:3px;background:linear-gradient(160deg,#b8934a,#fff1c9,#b8934a);clip-path:polygon(18% 0,82% 0,100% 12%,100% 100%,0 100%,0 12%)}
+.oc .ph{aspect-ratio:3/4;clip-path:polygon(18% 0,82% 0,100% 12%,100% 100%,0 100%,0 12%)}
+.duo h3{font-size:19px;letter-spacing:.08em;margin-top:12px;line-height:1.25}.duo p{font-size:12.5px;color:var(--muted);line-height:1.5}
+.evc{position:relative;margin-top:22px;padding:30px 20px 26px;text-align:center;background:var(--card);clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,14px 100%,0 calc(100% - 14px),0 14px);box-shadow:inset 0 0 0 1px var(--gold),inset 0 0 0 5px var(--card),inset 0 0 0 6px var(--gold)}
+.evc h3{font-size:25px}.evc b{display:block;font:500 12px var(--f-body);letter-spacing:.24em;color:var(--gold);margin:6px 0 8px}.evc p{font-size:14px;color:var(--muted)}
+.cd{margin-top:34px;gap:10px}.cd div{border:1px solid var(--gold);padding:12px 0 8px;box-shadow:inset 0 0 0 3px var(--bg),inset 0 0 0 4px rgba(214,179,106,.5)}.cd b{font-size:32px;color:#fff1c9}
+.gal{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:24px;align-items:end}
+.gal .ph{aspect-ratio:1/2;clip-path:polygon(0 100%,0 14%,50% 0,100% 14%,100% 100%)}.gal .ph:nth-child(2){aspect-ratio:1/2.4}
+.bank,.w{border-radius:0}
+</style></head>
+<body class="locked">
+<div class="cover"><div class="in"><div class="gate l"></div><div class="gate r"></div>
+ <div class="emb"><p class="k">The Wedding of</p><h1 class="g1">Reza<br>&amp; Citra</h1><div class="dv"><i></i></div><p class="k" style="margin-top:14px;color:var(--muted)">Kepada Yth.</p><p class="g guest">Tamu Undangan</p><button class="btn" type="button" data-open>Buka Undangan</button></div>
+</div></div>
+<div class="app">
+ <section class="hero">
+  <div class="burst"></div>
+  <p class="k rv">Together with their families</p>
+  <h2 class="g1 rv">Reza<br>&amp; Citra</h2>
+  <div class="dv rv"><i></i></div>
+  <p class="k rv" style="margin-top:12px;color:var(--ink)">Sabtu · 6 November 2027</p>
+  <div class="frame"><div class="ph" data-lb><svg><use href="#c-pair"/></svg></div></div>
+ </section>
+ <div class="lights"></div>
+ <section class="pad cream">
+  <p class="k c rv">Bride &amp; Groom</p><h2 class="tt rv">Mempelai</h2><div class="dv rv" style="color:#9a7a34"><i></i></div>
+  <p class="lead rv">Dengan penuh syukur, kami mengundang Bapak/Ibu/Saudara/i untuk merayakan malam bahagia kami.</p>
+  <div class="duo">
+   <div class="rv" data-rv="l"><div class="oc"><div class="ph" data-lb><svg><use href="#c-groom"/></svg></div></div><h3>Reza Mahendra</h3><p>Putra Bapak Irawan<br>&amp; Ibu Susanti</p></div>
+   <div class="rv d2" data-rv="r"><div class="oc"><div class="ph" data-lb><svg><use href="#c-bride"/></svg></div></div><h3>Citra Anindya</h3><p>Putri Bapak Gunawan<br>&amp; Ibu Melati</p></div>
+  </div>
+ </section>
+ <div class="lights"></div>
+ <section class="pad fanbg">
+  <p class="k c rv">Save the Date</p><h2 class="tt g1 rv">Rangkaian Acara</h2><div class="dv rv"><i></i></div>
+  <div class="evc rv" data-rv="z"><h3>Akad Nikah</h3><b>16.00 WITA</b><p>Sabtu, 6 November 2027<br>Ballroom Hotel Contoh, Jl. Merpati No. 8</p></div>
+  <div class="evc rv" data-rv="z"><h3>Resepsi</h3><b>19.00 WITA – SELESAI</b><p>Sabtu, 6 November 2027<br>Ballroom Hotel Contoh, Jl. Merpati No. 8</p><p style="margin-top:14px"><a class="btn sm" data-map>Lihat Lokasi</a> <a class="btn ghost sm" data-cal>Kalender</a></p></div>
+  <div class="cd rv" data-cd></div>
+ </section>
+ <section class="pad"><p class="k c rv">Our Gallery</p><h2 class="tt g1 rv">Galeri</h2><div class="dv rv"><i></i></div>
+  <div class="gal rv"><div class="ph" data-lb><svg><use href="#c-back"/></svg></div><div class="ph" data-lb><svg><use href="#c-pair"/></svg></div><div class="ph" data-lb><svg><use href="#c-back"/></svg></div></div>
+ </section>
+ <div class="lights"></div>
+ <section class="pad cream"><p class="k c rv">Wedding Gift</p><h2 class="tt rv">Amplop Digital</h2><div class="dv rv" style="color:#9a7a34"><i></i></div><div id="kado" style="margin-top:16px"></div></section>
+ <section class="pad fanbg"><p class="k c rv">RSVP</p><h2 class="tt g1 rv">Ucapan &amp; Kehadiran</h2><div class="dv rv"><i></i></div><div id="ucapan" class="rv" style="margin-top:22px"></div></section>
+ <div class="lights"></div>
+ <section class="pad c"><p class="k rv">Thank You</p><h2 class="g1 rv" style="font-size:40px;line-height:1.2;margin-top:8px">Terima<br>Kasih</h2><div class="dv rv"><i></i></div><p class="lead rv">Kehadiran dan doa restu Anda adalah kehormatan bagi kami.</p><p class="rv" style="font:400 24px var(--f-disp);letter-spacing:.2em;margin-top:18px">REZA &amp; CITRA</p></section>
+</div>
+<script src="art.js"></script><script src="core.js"></script>
+<script>
+Inv.init({slug:"artdeco",name:"Gatsby Emas",couple:["Reza Mahendra","Citra Anindya"],date:"2027-11-06T16:00:00+08:00",music:"lofi",openDelay:1700,tilt:true,title:"Pernikahan Reza & Citra",colors:["#D6B36A","#fff1c9","#F3E7C9"]});
+Inv.gifts("#kado");Inv.wishes("#ucapan");
+</script>
+</body></html>

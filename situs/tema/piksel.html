@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gilang & Maya · Tema Piksel</title><meta name="robots" content="noindex"><meta name="theme-color" content="#1a1c2c">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="core.css">
+<style>
+:root{--page:#0d0e18;--bg:#1a1c2c;--ink:#f4f4f4;--muted:#94b0c2;--acc:#ffcd75;--on-acc:#1a1c2c;--card:#29366f;--line:#566c86;--field:#1a1c2c;--f-disp:"Press Start 2P",monospace;--f-body:"VT323",monospace;--r:0px;--r-btn:0px;--red:#b13e53;--pink:#ef7d57;--green:#a7f070;--cyan:#73eff7;--blue:#3b5dc9}
+body{font-size:21px;line-height:1.25}
+h1,h2,h3{font-family:var(--f-disp);font-weight:400;line-height:1.5}
+.app,.cover .in{background:radial-gradient(#fff 1px,transparent 1.4px) 0 0/90px 70px,radial-gradient(#73eff7 1px,transparent 1.4px) 40px 30px/120px 110px,var(--bg)}
+.btn{font:400 11px var(--f-disp);padding:12px 14px;box-shadow:0 4px 0 #b88a36,inset 0 -3px 0 rgba(0,0,0,.2);letter-spacing:0}.btn:active{transform:translateY(4px);box-shadow:none}
+.btn.ghost{box-shadow:inset 0 0 0 3px var(--acc)}
+.blink{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+svg.px{image-rendering:pixelated;shape-rendering:crispEdges;display:block}
+/* layar judul */
+.cover .in{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}
+.opening .cover .in{animation:crt .9s ease-in forwards}
+@keyframes crt{45%{transform:scale(1,.006);filter:brightness(4)}100%{transform:scale(0,.006);filter:brightness(4)}}
+.logo{font:400 30px/1.35 var(--f-disp);color:var(--acc);text-shadow:4px 4px 0 var(--red),8px 8px 0 #000}
+.duo0{display:flex;gap:22px;align-items:flex-end;margin:34px 0 26px}.duo0 svg{animation:hop .6s steps(2) infinite}.duo0 svg:nth-child(3){animation-delay:.3s}
+@keyframes hop{50%{transform:translateY(-8px)}}
+.cover .g{color:var(--cyan);margin:2px 0 22px;font-size:24px}
+/* HUD */
+.hud{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;background:#000;padding:8px 12px;font:400 9px var(--f-disp);border-bottom:4px solid var(--card)}
+.hud b{color:var(--red);font-weight:400}.hud span:last-child{color:var(--acc)}
+.sec{padding:34px 18px}
+.st{font-size:12px;color:var(--cyan);text-align:center}.tt{font-size:17px;text-align:center;color:var(--acc);margin:8px 0 18px;text-shadow:3px 3px 0 #000}
+.win{background:var(--card);border:4px solid var(--ink);box-shadow:0 0 0 4px #000,8px 8px 0 4px rgba(0,0,0,.5);padding:16px;margin-top:18px}
+.chars{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.chars .win{margin:0;padding:12px 10px;text-align:center}.chars svg{margin:0 auto 8px}
+.chars h3{font-size:10px;color:var(--acc)}.chars p{font-size:17px;color:var(--muted);line-height:1.1;margin-top:4px}
+.stat{display:grid;grid-template-columns:52px 1fr;gap:6px;align-items:center;font-size:17px;text-align:left;margin-top:4px}
+.stat i{height:10px;background:#000;position:relative;display:block}.stat i::after{content:"";position:absolute;inset:2px;right:auto;width:0;background:var(--green);transition:width 1.2s steps(10) .3s}
+.in .stat i::after{width:calc(var(--v) - 4px)}
+/* dialog RPG */
+.dlg{display:grid;grid-template-columns:64px 1fr;gap:12px;min-height:150px;cursor:pointer}
+.dlg p{font-size:22px;line-height:1.15}.dlg small{font:400 9px var(--f-disp);color:var(--acc);display:block;margin-bottom:8px}
+.dlg .nx{grid-column:2;text-align:right;color:var(--acc);font:400 10px var(--f-disp)}
+/* mini-game */
+.game{position:relative;height:290px;overflow:hidden;background:#000;border:4px solid var(--ink);box-shadow:0 0 0 4px #000;margin-top:16px;touch-action:manipulation}
+.game .h{position:absolute;top:-40px;cursor:pointer;padding:8px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(360px)}}
+.game .msg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font:400 11px/1.8 var(--f-disp);padding:14px;gap:12px}
+.ach{display:none;text-align:center}.won .ach{display:block;animation:pop .5s steps(4)}.won .game{display:none}
+@keyframes pop{from{transform:scale(0)}}
+.ach b{display:block;font:400 26px/1.5 var(--f-disp);color:var(--acc);text-shadow:4px 4px 0 var(--red)}
+.q{border-left:8px solid var(--acc)}.q h3{font-size:12px;color:var(--acc)}.q p{margin-top:6px}.q small{color:var(--green);font-size:18px}
+.cd{margin-top:20px;max-width:none}.cd div{background:#000;border:4px solid var(--card);padding:10px 0 6px}.cd b{font:400 20px var(--f-disp);color:var(--green)}.cd span{font:400 7px var(--f-disp);letter-spacing:0}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}.gal .ph{aspect-ratio:1;border:4px solid var(--ink);box-shadow:0 0 0 4px #000;--ph:linear-gradient(#3b5dc9,#29366f);--a-suit:#1a1c2c;--a-suit2:#000;--a-dress:#f4f4f4;--a-hijab:#ffcd75;--a-hijab2:#ef7d57;--a-flower:#b13e53}
+.gal .ph svg{image-rendering:pixelated}
+.bank{border:4px solid var(--ink);box-shadow:0 0 0 4px #000;background:var(--card)}.bank b{font:400 15px var(--f-disp);margin:10px 0}.bank small{font:400 9px var(--f-disp);letter-spacing:0}.bank span{font-size:19px}
+.wform .wn,.wform textarea{font:400 21px var(--f-body);border:4px solid var(--line);color:var(--ink)}
+.att span{font-size:19px;border-width:3px}.w{border:0;border-left:6px solid var(--green);background:#000}.w b{font:400 9px var(--f-disp)}.w i{font-size:14px}.w p{font-size:20px}.w time{font-size:15px}
+.end{text-align:center;padding:60px 18px}
+.demo-note{font-family:var(--f-body);font-size:16px}
+</style></head>
+<body class="locked">
+<div class="cover"><div class="in">
+ <p class="st" style="margin-bottom:18px">★ 2 PLAYER GAME ★</p>
+ <h1 class="logo">WEDDING<br>QUEST</h1>
+ <div class="duo0"><svg class="px" data-sp="groom" data-s="7"></svg><svg class="px" data-sp="heart" data-s="5" style="margin-bottom:40px"></svg><svg class="px" data-sp="bride" data-s="7"></svg></div>
+ <p style="font:400 9px var(--f-disp);color:var(--muted)">PEMAIN:</p><p class="g guest">Tamu Undangan</p>
+ <button class="btn" type="button" data-open><span class="blink">▶</span> PRESS START</button>
+ <p style="font:400 8px var(--f-disp);color:var(--line);margin-top:28px">© 2028 GILANG &amp; MAYA</p>
+</div></div>
+<div class="app">
+ <div class="hud"><span><b id="hp">♥♥♥♥♥</b></span><span>LV.<i id="lv" style="font-style:normal">1</i></span><span>SCORE <i id="sc" style="font-style:normal">0000</i></span></div>
+ <section class="sec">
+  <p class="st rv">STAGE 1</p><h2 class="tt rv">PILIH KARAKTER</h2>
+  <div class="chars">
+   <div class="win rv" data-rv="l"><svg class="px" data-sp="groom" data-s="8"></svg><h3>GILANG</h3><p>Gilang Ramadhan<br>Putra Bpk. Anton &amp; Ibu Nur</p>
+    <div class="stat"><span>SETIA</span><i style="--v:100%"></i></div><div class="stat"><span>SABAR</span><i style="--v:90%"></i></div><div class="stat"><span>HUMOR</span><i style="--v:75%"></i></div></div>
+   <div class="win rv d2" data-rv="r"><svg class="px" data-sp="bride" data-s="8"></svg><h3>MAYA</h3><p>Maya Kusuma<br>Putri Bpk. Bambang &amp; Ibu Eka</p>
+    <div class="stat"><span>SETIA</span><i style="--v:100%"></i></div><div class="stat"><span>MASAK</span><i style="--v:85%"></i></div><div class="stat"><span>SENYUM</span><i style="--v:100%"></i></div></div>
+  </div>
+ </section>
+ <section class="sec" style="padding-top:6px">
+  <p class="st rv">STAGE 2</p><h2 class="tt rv">KISAH PETUALANGAN</h2>
+  <div class="win dlg rv" id="dlg"><svg class="px" id="dface" data-sp="groom" data-s="5"></svg><div><small id="dwho">GILANG</small><p id="dtxt"></p></div><span class="nx blink">▼ KETUK</span></div>
+ </section>
+ <section class="sec" style="padding-top:6px" id="bonus">
+  <p class="st rv">BONUS STAGE</p><h2 class="tt rv">TANGKAP 5 HATI</h2>
+  <p class="c rv" style="color:var(--muted)">Ketuk hati yang jatuh untuk membuka tanggal pernikahan!</p>
+  <div class="game" id="game"><div class="msg" id="gmsg"><span>TANGKAP: <b id="got" style="color:var(--red)">0</b>/5</span><button class="btn" type="button" id="gstart">MULAI</button></div></div>
+  <div class="win ach"><p class="st">★ ACHIEVEMENT UNLOCKED ★</p><b>08·07·2028</b><p>Sabtu, 8 Juli 2028</p></div>
+ </section>
+ <section class="sec" style="padding-top:6px">
+  <p class="st rv">STAGE 3</p><h2 class="tt rv">MISI UTAMA</h2>
+  <div class="win q rv"><h3>[!] MISI 1: AKAD NIKAH</h3><p>Sabtu, 8 Juli 2028 · 08.00 WITA<br>Masjid Agung Contoh, Jl. Nusa Indah No. 5</p><small>Hadiah: Sah +∞</small></div>
+  <div class="win q rv"><h3>[!] MISI 2: RESEPSI</h3><p>Sabtu, 8 Juli 2028 · 11.00 WITA – selesai<br>Gedung Serbaguna Contoh, Jl. Nusa Indah No. 22</p><small>Hadiah: Makan enak +100</small><p style="margin-top:14px"><a class="btn" data-map>PETA</a> &nbsp; <a class="btn ghost" data-cal>SIMPAN</a></p></div>
+  <p class="st rv" style="margin-top:28px">TIME LEFT</p><div class="cd rv" data-cd></div>
+ </section>
+ <section class="sec" style="padding-top:6px"><p class="st rv">GALLERY</p><h2 class="tt rv">SCREENSHOT</h2>
+  <div class="gal"><div class="ph rv" data-lb><svg><use href="#c-pair"/></svg></div><div class="ph rv d1" data-lb><svg><use href="#c-back"/></svg></div></div></section>
+ <section class="sec" style="padding-top:6px"><p class="st rv">ITEM SHOP</p><h2 class="tt rv">KIRIM KOIN</h2><p class="c rv" style="color:var(--muted)">Doa restu saja sudah cukup. Tapi kalau mau kirim koin:</p><div id="kado"></div></section>
+ <section class="sec" style="padding-top:6px"><p class="st rv">GUESTBOOK</p><h2 class="tt rv">HIGH SCORES</h2><div class="win rv"><div id="ucapan"></div></div></section>
+ <section class="end"><p class="st rv">GAME OVER?</p><h2 class="logo rv" style="font-size:20px;margin:14px 0">NO. HAPPILY<br>EVER AFTER</h2><div class="duo0 rv" style="justify-content:center;margin:26px 0"><svg class="px" data-sp="groom" data-s="6"></svg><svg class="px" data-sp="heart" data-s="5" style="margin-bottom:34px"></svg><svg class="px" data-sp="bride" data-s="6"></svg></div><p class="rv">Terima kasih sudah bermain,<br><span class="guest" style="color:var(--cyan)">Tamu Undangan</span>!</p><p class="blink" style="font:400 9px var(--f-disp);color:var(--acc);margin-top:22px">INSERT COIN TO CONTINUE</p></section>
+</div>
+<script src="art.js"></script><script src="core.js"></script>
+<script>
+/* sprite piksel */
+const PAL={k:"#1a1c2c",s:"#f2c39f",d:"#333c57",w:"#f4f4f4",b:"#3b5dc9",h:"#ffcd75",p:"#f4f4f4",r:"#b13e53",o:"#ef7d57"};
+const SP={groom:["....kkkk....","...kkkkkk...","...kkkkkk...","...ssssss...","...sdssds...","...ssssss...","....ssss....","...bbwwbb...","..bbbwwbbb..","..bbbwwbbb..","..sbbbbbbs..","...bbbbbb...","...dd..dd...","...dd..dd...","...dd..dd...","..kkk..kkk.."],
+ bride:["....hhhh....","...hhhhhh...","..hhhhhhhh..","..hhsssshh..","..hsdssdsh..","..hhsssshh..","..hhhsshhh..","...hhhhhh...","...pphhpp...","..pppppppp..","..pppoppppp.",".pppppppppp.",".pppppppppp.",".pppppppppp.","pppppppppppp","pppppppppppp"],
+ heart:[".rr.rr.","rrrrrrr","rrrrrrr",".rrrrr.","..rrr..","...r..."]};
+function sprite(svg,name,s){const rows=SP[name];let h="";rows.forEach((row,y)=>[...row].forEach((c,x)=>{if(c!==".")h+='<rect x="'+x+'" y="'+y+'" width="1.02" height="1.02" fill="'+PAL[c]+'"/>';}));svg.setAttribute("viewBox","0 0 "+rows[0].length+" "+rows.length);svg.setAttribute("width",rows[0].length*s);svg.setAttribute("height",rows.length*s);svg.innerHTML=h;}
+document.querySelectorAll("svg[data-sp]").forEach(v=>sprite(v,v.dataset.sp,+v.dataset.s));
+const sc=document.getElementById("sc"),lv=document.getElementById("lv");
+Inv.init({slug:"piksel",name:"Piksel",couple:["Gilang Ramadhan","Maya Kusuma"],date:"2028-07-08T08:00:00+08:00",music:"chip",openDelay:950,title:"Pernikahan Gilang & Maya",colors:["#ffcd75","#b13e53","#73eff7","#a7f070"],
+ onScroll(){const p=parseFloat(getComputedStyle(document.body).getPropertyValue("--sp"))||0;sc.textContent=String(Math.round(p*9999)).padStart(4,"0");lv.textContent=1+Math.floor(p*8.99);}});
+/* dialog RPG */
+(function(){const L=[["GILANG","groom","Level 1: kami bertemu di warnet. Dia mengalahkan saya 5-0."],["MAYA","bride","Habis itu dia minta rematch… setiap hari. Selama dua tahun."],["GILANG","groom","Level 50: saya kumpulkan keberanian (dan tabungan) untuk melamar."],["MAYA","bride","Saya jawab: “YES” tanpa pikir panjang. Critical hit!"],["GILANG","groom","Final stage: pelaminan. Dan kamu, diundang jadi saksi!"]];
+ let i=-1,typing=null;const box=document.getElementById("dlg"),tx=document.getElementById("dtxt"),who=document.getElementById("dwho"),face=document.getElementById("dface");
+ function show(){i=(i+1)%L.length;const l=L[i];who.textContent=l[0];who.style.color=l[1]==="bride"?"#ef7d57":"";sprite(face,l[1],5);let k=0;clearInterval(typing);typing=setInterval(()=>{tx.textContent=l[2].slice(0,++k);if(k>=l[2].length){clearInterval(typing);typing=null;}},Inv.reduce?1:28);}
+ box.addEventListener("click",()=>{if(typing){clearInterval(typing);typing=null;tx.textContent=L[i][2];}else show();});
+ new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();show();}},{threshold:.5}).observe(box);})();
+/* mini-game tangkap hati */
+(function(){const g=document.getElementById("game"),got=document.getElementById("got"),msg=document.getElementById("gmsg"),sec=document.getElementById("bonus");let n=0,timer=null;
+ function spawn(){const h=document.createElement("div");h.className="h";h.style.left=(4+Math.random()*78)+"%";h.style.animationDuration=(2.2+Math.random()*1.6)+"s";const s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("class","px");sprite(s,"heart",6);h.appendChild(s);
+  h.addEventListener("pointerdown",e=>{e.preventDefault();if(h._x)return;h._x=1;n++;got.textContent=n;const r=h.getBoundingClientRect();Inv.burst(r.left+20,r.top+20,["#b13e53","#ffcd75","#f4f4f4"],10);h.remove();if(n>=5)win();});
+  h.addEventListener("animationend",()=>h.remove());g.appendChild(h);}
+ function win(){clearInterval(timer);sec.classList.add("won");const r=sec.getBoundingClientRect();Inv.burst(innerWidth/2,Math.max(120,r.top+200),null,50);Inv.toast("Achievement unlocked: tanggal pernikahan!");}
+ document.getElementById("gstart").addEventListener("click",()=>{msg.style.alignItems="flex-start";msg.style.justifyContent="flex-start";msg.style.pointerEvents="none";document.getElementById("gstart").remove();spawn();timer=setInterval(spawn,650);});})();
+Inv.gifts("#kado");Inv.wishes("#ucapan",{btn:"SAVE",ph:"Tulis ucapan & doa"});
+</script>
+</body></html>

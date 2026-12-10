@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bima & Ayu · Tema Terakota</title><meta name="robots" content="noindex"><meta name="theme-color" content="#C46A4A">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="core.css">
+<style>
+:root{--page:#5b2f22;--bg:#F3E6D8;--ink:#4A2E22;--muted:#9a7d6c;--acc:#C46A4A;--card:#fbf3ea;--line:#e4cfba;--f-disp:"DM Serif Display",serif;--f-body:"Jost",sans-serif;--rust:#9C4A2F;--mus:#D9A441;--sand:#E9D2B8;
+ --a-hijab:#f6ead9;--a-hijab2:#e2cdb2;--a-dress:#fbf4ea;--a-suit:#9C4A2F;--a-suit2:#7c3a24;--a-peci:#4A2E22;--a-flower:#D9A441;--a-leaf:#a3a380;--a-gold:#D9A441;--ph:linear-gradient(180deg,#e9c9a6,#d9a77f)}
+h1,h2,h3{font-family:var(--f-disp);font-weight:400}
+.k{font:500 10.5px var(--f-body);letter-spacing:.38em;text-transform:uppercase;color:var(--acc)}
+/* sampul: gapura lengkung bertumpuk + matahari */
+.cover .in{background:var(--bg);text-align:center;transition:transform 1.3s cubic-bezier(.6,0,.4,1),opacity .5s ease .8s;transform-origin:50% 86%}
+.opening .cover .in{transform:scale(11);opacity:0}
+.arcs{position:absolute;left:50%;bottom:0;width:120%;height:74%;transform:translateX(-50%)}
+.arcs i{position:absolute;left:50%;bottom:0;transform:translateX(-50%);border-radius:999px 999px 0 0;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) both}
+.arcs i:nth-child(1){width:100%;height:100%;background:var(--sand)}
+.arcs i:nth-child(2){width:80%;height:84%;background:var(--mus);animation-delay:.12s}
+.arcs i:nth-child(3){width:60%;height:67%;background:var(--acc);animation-delay:.24s}
+.arcs i:nth-child(4){width:40%;height:50%;background:var(--rust);animation-delay:.36s}
+.arcs i:nth-child(5){width:21%;height:33%;background:var(--bg);animation-delay:.48s}
+@keyframes grow{from{transform:translate(-50%,100%)}}
+.cv{position:absolute;left:0;right:0;top:7vh;padding:0 24px;z-index:2}
+.cv h1{font-size:clamp(44px,13vw,58px);line-height:1;margin-top:8px}.cv h1 i{font-size:.6em;color:var(--acc)}
+.cb{position:absolute;left:34px;right:34px;bottom:5vh;z-index:2;background:var(--bg);border-radius:22px;padding:16px 14px 18px;box-shadow:0 14px 34px rgba(74,46,34,.35);animation:grow2 1s ease .7s both}
+@keyframes grow2{from{opacity:0;transform:translateY(30px)}}
+.cb .g{font:400 22px var(--f-disp);margin:2px 0 12px}
+/* isi */
+.hero{height:100svh;min-height:620px;overflow:hidden;text-align:center;padding-top:9vh;background:linear-gradient(180deg,#f8dcc0,var(--bg) 70%)}
+.sun{position:absolute;left:50%;top:44%;width:210px;height:210px;margin-left:-105px;border-radius:50%;background:radial-gradient(circle,#f2b85c,var(--mus));transform:translateY(calc((1 - var(--p,.5))*260px - 130px));box-shadow:0 0 0 22px rgba(217,164,65,.18),0 0 0 48px rgba(217,164,65,.1)}
+.hero .ph{position:absolute;left:50%;bottom:0;width:72%;height:54%;transform:translateX(-50%);border-radius:999px 999px 0 0;--ph:var(--acc);box-shadow:0 0 0 12px var(--sand),0 0 0 24px #efdcc6}
+.hero h2{font-size:52px;line-height:1.02;position:relative}.hero h2 i{color:var(--acc);font-size:.6em}
+.lead{max-width:320px;margin:12px auto 0;color:#7a5a4a}
+.duo{position:relative;height:330px;margin-top:26px}
+.duo .ph{position:absolute;width:56%;height:100%;border-radius:999px 999px 0 0;top:0}
+.duo .ph:nth-child(1){left:0;--ph:var(--rust)}.duo .ph:nth-child(2){right:0;top:34px;height:calc(100% - 34px);--ph:var(--mus);box-shadow:-8px 0 0 var(--bg)}
+.nm{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;text-align:center}
+.nm h3{font-size:22px;line-height:1.15}.nm p{font-size:12.5px;color:var(--muted);line-height:1.5}
+.clay{background:var(--acc);color:#fff}.clay .k{color:#fbe6d0}
+.tt{font-size:38px;line-height:1.05;margin-top:6px}
+.evc{background:var(--bg);color:var(--ink);border-radius:999px 999px 18px 18px;padding:70px 22px 26px;margin-top:22px;text-align:center}
+.evc h3{font-size:28px}.evc b{display:block;font:500 12px var(--f-body);letter-spacing:.24em;color:var(--acc);margin:6px 0}
+.evc p{font-size:14px;color:#7a5a4a}
+.rb{width:120px;height:60px;margin:0 auto 4px;position:relative;overflow:hidden}
+.rb i{position:absolute;left:50%;bottom:-100%;border-radius:50%;transform:translateX(-50%);border:7px solid}
+.rb i:nth-child(1){width:120px;height:120px;border-color:var(--rust)}.rb i:nth-child(2){width:90px;height:90px;bottom:-75%;border-color:var(--mus)}.rb i:nth-child(3){width:60px;height:60px;bottom:-50%;border-color:var(--acc)}
+.cd{margin-top:34px}.cd b{font-size:38px}
+.gal{display:flex;gap:8px;align-items:flex-end;margin-top:24px;height:300px}
+.gal .ph{flex:1;border-radius:999px 999px 0 0}.gal .ph:nth-child(1){height:74%;--ph:var(--mus)}.gal .ph:nth-child(2){height:100%;--ph:var(--acc)}.gal .ph:nth-child(3){height:84%;--ph:var(--rust)}
+</style></head>
+<body class="locked">
+<div class="cover"><div class="in">
+ <div class="cv"><p class="k">The Wedding of</p><h1>Bima <i>&amp;</i> Ayu</h1><p class="k" style="margin-top:10px;color:var(--ink)">21 · 08 · 2027</p></div>
+ <div class="arcs"><i></i><i></i><i></i><i></i><i></i></div>
+ <div class="cb"><p class="k">Kepada Yth.</p><p class="g guest">Tamu Undangan</p><button class="btn" type="button" data-open>Buka Undangan</button></div>
+</div></div>
+<div class="app">
+ <section class="hero" data-prog>
+  <p class="k rv">Kami Menikah</p><h2 class="rv">Bima <i>&amp;</i> Ayu</h2><p class="k rv" style="margin-top:8px;color:var(--ink)">Sabtu, 21 Agustus 2027</p>
+  <div class="sun"></div>
+  <div class="ph" data-lb><svg><use href="#c-pair"/></svg></div>
+ </section>
+ <section class="pad c">
+  <div class="rb rv"><i></i><i></i><i></i></div>
+  <p class="lead rv">Dengan memohon rahmat Tuhan Yang Maha Esa, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di hari bahagia kami.</p>
+  <div class="duo rv" data-rv="z"><div class="ph" data-lb><svg><use href="#c-groom"/></svg></div><div class="ph" data-lb><svg><use href="#c-bride"/></svg></div></div>
+  <div class="nm rv"><div><h3>Bima Saputra</h3><p>Putra Bapak Joko<br>&amp; Ibu Rini</p></div><div><h3>Ayu Lestari</h3><p>Putri Bapak Made<br>&amp; Ibu Sari</p></div></div>
+ </section>
+ <section class="pad c clay">
+  <p class="k rv">Catat Tanggalnya</p><h2 class="tt rv">Rangkaian Acara</h2>
+  <div class="evc rv"><h3>Akad Nikah</h3><b>09.00 WITA</b><p>Sabtu, 21 Agustus 2027<br>Kediaman Mempelai Wanita, Jl. Cempaka No. 3</p></div>
+  <div class="evc rv"><h3>Resepsi</h3><b>11.00 WITA – SELESAI</b><p>Sabtu, 21 Agustus 2027<br>Gedung Serbaguna Contoh, Jl. Cempaka No. 20</p><p style="margin-top:14px"><a class="btn sm" data-map>Lihat Lokasi</a> <a class="btn ghost sm" data-cal>Kalender</a></p></div>
+  <div class="cd rv" data-cd></div>
+ </section>
+ <section class="pad c"><p class="k rv">Potret Kami</p><h2 class="tt rv">Galeri</h2>
+  <div class="gal rv"><div class="ph" data-lb><svg><use href="#c-back"/></svg></div><div class="ph" data-lb><svg><use href="#c-pair"/></svg></div><div class="ph" data-lb><svg><use href="#c-back"/></svg></div></div>
+ </section>
+ <section class="pad c" style="background:var(--sand)"><p class="k rv">Tanda Kasih</p><h2 class="tt rv">Amplop Digital</h2><div id="kado" style="margin-top:14px"></div></section>
+ <section class="pad"><div class="c"><p class="k rv">Doa &amp; Ucapan</p><h2 class="tt rv">Buku Tamu</h2></div><div id="ucapan" class="rv" style="margin-top:22px"></div></section>
+ <section class="pad c clay"><div class="rb rv" style="filter:brightness(0) invert(1);opacity:.85"><i></i><i></i><i></i></div><h2 class="tt rv">Terima Kasih</h2><p class="lead rv" style="color:#fbe6d0">Kehadiran dan doa restu Anda adalah kebahagiaan bagi kami.</p><p class="tt rv" style="font-size:30px;margin-top:18px">Bima &amp; Ayu</p></section>
+</div>
+<script src="art.js"></script><script src="core.js"></script>
+<script>
+Inv.init({slug:"terakota",name:"Terakota",couple:["Bima Saputra","Ayu Lestari"],date:"2027-08-21T09:00:00+08:00",music:"lofi",openDelay:1300,title:"Pernikahan Bima & Ayu",colors:["#C46A4A","#D9A441","#9C4A2F","#fff"]});
+Inv.gifts("#kado");Inv.wishes("#ucapan");
+</script>
+</body></html>

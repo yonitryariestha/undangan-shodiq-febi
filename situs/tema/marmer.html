@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kevin & Clara · Tema Marmer</title><meta name="robots" content="noindex"><meta name="theme-color" content="#f5f4f1">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="core.css">
+<style>
+:root{--page:#cfcdc8;--bg:#f6f5f2;--ink:#1d1d1f;--muted:#85827c;--acc:#1d1d1f;--card:rgba(255,255,255,.8);--line:#d9d5cb;--f-disp:"Cinzel",serif;--f-body:"Cormorant Garamond",serif;--r:0px;--r-btn:0px;--gold:#B8913F;
+ --mb:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='460' height='700'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='turbulence' baseFrequency='.004 .011' numOctaves='4' seed='8'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .54 -7 0 0 0 .9'/%3E%3C/filter%3E%3Crect width='460' height='700' filter='url(%23m)'/%3E%3C/svg%3E");
+ --foil:linear-gradient(115deg,#6f5216 0%,#a8842f 25%,#d6b765 calc(42% + var(--tx,0)*22%),#8f6d22 60%,#b8913f 80%,#6f5216 100%);
+ --a-hijab:#f4f2ee;--a-hijab2:#d8d4cb;--a-dress:#fff;--a-suit:#1d1d1f;--a-suit2:#111;--a-flower:#e9d08d;--a-leaf:#b9b5a8;--a-gold:#B8913F;--ph:linear-gradient(180deg,#e6e3dc,#cfcbc1)}
+body{font-size:17px;line-height:1.55}
+.app,.sl{background:var(--mb) 0 0/460px 700px,linear-gradient(160deg,#fbfaf8,#eeece7)}
+.foil{background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.k{font:500 10px var(--f-disp);letter-spacing:.42em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:var(--f-disp);font-weight:400;letter-spacing:.1em;text-transform:uppercase}
+.btn{font:500 11px var(--f-disp);letter-spacing:.24em;text-transform:uppercase}
+/* sampul: lempeng marmer terbelah */
+.cover .in{background:#fffdf5}
+.sl{position:absolute;inset:0;transition:transform 1.4s cubic-bezier(.7,0,.2,1) .35s}
+.sl.a{clip-path:polygon(0 0,100% 0,0 100%)}.sl.b{clip-path:polygon(100% 0,100% 100%,0 100%)}
+.opening .sl.a{transform:translate(-55%,-45%)}.opening .sl.b{transform:translate(55%,45%)}
+.txt{position:absolute;inset:18px;border:1px solid var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;transition:opacity .4s}
+.txt::before{content:"";position:absolute;inset:5px;border:1px solid rgba(184,145,63,.4);pointer-events:none}
+.opening .txt{opacity:0}
+.mono{font:400 92px/1 var(--f-disp);letter-spacing:0}.mono i{font:italic 300 .5em var(--f-body);margin:0 6px;vertical-align:12px}
+.cover h1{font-size:19px;margin-top:10px;letter-spacing:.3em}
+.cover .g{font:italic 500 24px var(--f-body);margin:4px 0 18px}
+/* isi */
+.hero{text-align:center;padding:90px 26px 60px}
+.hero h2{font-size:clamp(38px,11.5vw,50px);line-height:1.2}.hero h2 i{font:italic 300 .7em var(--f-body);text-transform:none;display:block;letter-spacing:0}
+.pf{position:relative;width:68%;margin:34px auto 0}.pf::before{content:"";position:absolute;inset:-12px 12px 12px -12px;border:1px solid var(--gold)}
+.pf .ph{aspect-ratio:3/4;position:relative}
+.lead{font:italic 400 20px/1.5 var(--f-body);max-width:320px;margin:0 auto;text-align:center;color:#55524c}
+.tt{font-size:25px;text-align:center;margin-top:8px}
+.hr{width:1px;height:54px;background:var(--gold);margin:0 auto 18px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:26px 18px;margin-top:30px;text-align:center}
+.duo .pf{width:100%;margin:0}.duo h3{font-size:16px;margin-top:18px;line-height:1.3}.duo p{font-size:15px;color:var(--muted);line-height:1.35;font-style:italic}
+.sc{position:relative;width:min(300px,86%);height:150px;margin:26px auto 0;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 20px 40px rgba(0,0,0,.12);overflow:hidden}
+.sc::before{content:"";position:absolute;inset:7px;border:1px solid var(--gold);pointer-events:none}
+.sc b{font:400 44px/1.1 var(--f-disp);letter-spacing:.06em}.sc span{font:500 11px var(--f-disp);letter-spacing:.34em;color:var(--gold)}
+.noir{background:#141415;color:#f3f0e8;--ink:#f3f0e8;--muted:#a8a49a;--card:rgba(255,255,255,.04);--field:rgba(255,255,255,.06);--line:rgba(184,145,63,.5);--acc:#e9d08d;--on-acc:#141415}
+.evc{border:1px solid var(--line);padding:26px 18px;margin-top:18px;text-align:center}
+.evc h3{font-size:21px}.evc b{display:block;font:500 11px var(--f-disp);letter-spacing:.26em;color:#e9d08d;margin:8px 0}.evc p{color:var(--muted);font-style:italic}
+.cd{margin-top:34px}.cd b{font:400 34px var(--f-disp)}.cd span{font-family:var(--f-disp);font-size:9px}
+.gal{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:8px;margin-top:26px;height:340px}.gal .ph:first-child{grid-row:span 2}
+.bank b{font-family:var(--f-disp)}.bank span,.w p{font-size:16px}.w time{font-family:system-ui}
+</style></head>
+<body class="locked">
+<div class="cover"><div class="in"><div class="sl a"></div><div class="sl b"></div>
+ <div class="txt"><p class="k">The Wedding of</p><p class="mono foil">K<i>&amp;</i>C</p><h1>Kevin &amp; Clara</h1><p class="k" style="margin-top:34px;color:var(--muted)">Kepada Yth.</p><p class="g guest">Tamu Undangan</p><button class="btn ghost" type="button" data-open>Buka Undangan</button></div>
+</div></div>
+<div class="app">
+ <section class="hero">
+  <p class="k rv">Together with their families</p>
+  <h2 class="foil rv" style="margin-top:14px">Kevin<i>and</i>Clara</h2>
+  <p class="k rv" style="margin-top:16px;color:var(--ink)">19 · 02 · 2028</p>
+  <div class="pf rv" data-rv="z"><div class="ph" data-lb><svg><use href="#c-pair"/></svg></div></div>
+ </section>
+ <section class="pad" style="padding-top:20px">
+  <div class="hr rv"></div>
+  <p class="lead rv">“Dan dua menjadi satu.<br>Dengan sukacita kami mengundang Anda untuk merayakan hari pernikahan kami.”</p>
+  <div class="duo">
+   <div class="rv" data-rv="l"><div class="pf"><div class="ph" data-lb><svg><use href="#c-groom"/></svg></div></div><h3>Kevin Hartanto</h3><p>Putra Bapak Robert<br>&amp; Ibu Linda</p></div>
+   <div class="rv d2" data-rv="r"><div class="pf"><div class="ph" data-lb><svg><use href="#c-bride"/></svg></div></div><h3>Clara Wijayanti</h3><p>Putri Bapak Stefanus<br>&amp; Ibu Maria</p></div>
+  </div>
+ </section>
+ <section class="pad c">
+  <p class="k rv">Save the Date</p><h2 class="tt rv">Gosok Lapisan Emas</h2>
+  <div class="sc rv" data-rv="z" id="sc"><span>SABTU</span><b>19.02.28</b><span>FEBRUARI 2028</span></div>
+ </section>
+ <section class="pad noir">
+  <p class="k c rv">The Celebration</p><h2 class="tt foil rv">Rangkaian Acara</h2>
+  <div class="evc rv"><h3>Pemberkatan</h3><b>10.00 WITA</b><p>Sabtu, 19 Februari 2028<br>Gedung Ibadah Contoh, Jl. Flamboyan No. 6</p></div>
+  <div class="evc rv"><h3>Resepsi</h3><b>18.30 WITA – SELESAI</b><p>Sabtu, 19 Februari 2028<br>Ballroom Hotel Contoh, Jl. Flamboyan No. 25</p><p style="margin-top:14px"><a class="btn sm" data-map>Lihat Lokasi</a> <a class="btn ghost sm" data-cal>Kalender</a></p></div>
+  <div class="cd rv" data-cd></div>
+ </section>
+ <section class="pad"><p class="k c rv">Moments</p><h2 class="tt rv">Galeri</h2>
+  <div class="gal rv"><div class="ph" data-lb><svg><use href="#c-back"/></svg></div><div class="ph" data-lb><svg><use href="#c-bride"/></svg></div><div class="ph" data-lb><svg><use href="#c-groom"/></svg></div></div>
+ </section>
+ <section class="pad c" style="padding-top:10px"><div class="hr rv"></div><p class="k rv">Wedding Gift</p><h2 class="tt rv">Amplop Digital</h2><div id="kado" style="margin-top:16px"></div></section>
+ <section class="pad noir"><p class="k c rv">RSVP</p><h2 class="tt foil rv">Ucapan &amp; Kehadiran</h2><div id="ucapan" class="rv" style="margin-top:24px"></div></section>
+ <section class="pad c" style="padding:100px 26px"><p class="mono foil rv" style="font-size:70px">K<i>&amp;</i>C</p><h2 class="tt rv" style="margin-top:14px">Terima Kasih</h2><p class="lead rv" style="margin-top:10px">Kehadiran dan doa Anda adalah hadiah terindah bagi kami.</p></section>
+</div>
+<script src="art.js"></script><script src="core.js"></script>
+<script>
+Inv.init({slug:"marmer",name:"Marmer",couple:["Kevin Hartanto","Clara Wijayanti"],date:"2028-02-19T10:00:00+08:00",music:"piano",openDelay:1700,tilt:true,title:"Pernikahan Kevin & Clara",colors:["#e9d08d","#B8913F","#fff6d0","#1d1d1f"]});
+Inv.scratch("#sc",{text:"GOSOK DI SINI",onDone(){const r=document.getElementById("sc").getBoundingClientRect();Inv.burst(r.left+r.width/2,r.top+r.height/2,null,40);Inv.toast("Sampai jumpa di hari bahagia kami!");}});
+Inv.gifts("#kado");Inv.wishes("#ucapan");
+</script>
+</body></html>

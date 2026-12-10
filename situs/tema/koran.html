@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dimas & Putri · Tema Warta Bahagia</title><meta name="robots" content="noindex"><meta name="theme-color" content="#1b1a18">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="core.css">
+<style>
+:root{--page:#1b1a18;--bg:#F1EBDD;--ink:#1a1917;--muted:#6f6a5e;--acc:#1a1917;--card:#f7f2e6;--line:#1a1917;--field:#fbf7ec;--f-disp:"Playfair Display",serif;--f-body:"Lora",serif;--r:0px;--r-btn:0px;--red:#B3261E;
+ --a-hijab:#e9e4d8;--a-hijab2:#c9c3b4;--a-dress:#f6f2e8;--a-suit:#2b2a27;--a-suit2:#1d1c1a;--a-flower:#bdb7a8;--a-leaf:#8d8a7c;--a-gold:#8d8a7c;--ph:linear-gradient(180deg,#d9d4c6,#b9b3a3)}
+.app{background:var(--bg) radial-gradient(rgba(0,0,0,.035) 1px,transparent 1.4px) 0 0/5px 5px}
+.mast{font:400 44px/1 "UnifrakturMaguntia",serif;text-align:center}
+.rule{border-top:3px double var(--ink);border-bottom:1px solid var(--ink);height:6px}
+.meta{display:flex;justify-content:space-between;font:500 9.5px var(--f-body);letter-spacing:.12em;text-transform:uppercase;padding:5px 0}
+.lbl{display:inline-block;background:var(--ink);color:var(--bg);font:600 10px var(--f-body);letter-spacing:.2em;text-transform:uppercase;padding:3px 8px}
+/* sampul: koran berputar */
+.cover{background:var(--page)}
+.cover .in{background:transparent;display:flex;align-items:center;justify-content:center}
+.paper{width:82%;background:var(--bg);padding:20px 18px 24px;text-align:center;box-shadow:0 30px 60px rgba(0,0,0,.6),8px 8px 0 #d8d1bf,16px 16px 0 #bfb8a5;transform:rotate(-4deg);animation:spin 1.3s cubic-bezier(.2,.8,.3,1) both}
+@keyframes spin{from{transform:rotate(-724deg) scale(.05);opacity:0}}
+.opening .paper{transform:rotate(0) scale(7);opacity:0;transition:transform 1s ease-in,opacity .4s ease .6s}
+.paper .mast{font-size:36px}
+.paper h1{font:900 30px/1.05 var(--f-disp);text-transform:uppercase;margin:14px 0 6px}
+.paper .g{font:italic 500 21px var(--f-disp);border-top:1px solid;border-bottom:1px solid;padding:8px 0;margin:8px 0 16px}
+/* isi */
+.wrap{padding:22px 18px 30px}
+.hl{font:900 clamp(34px,10.5vw,44px)/1.02 var(--f-disp);text-transform:uppercase;text-align:center;margin:16px 0 8px;letter-spacing:-.01em}
+.sub{font:italic 400 17px/1.4 var(--f-disp);text-align:center;color:#3d3a34}
+.fig{position:relative;margin:18px 0 0}
+.fig .ph{aspect-ratio:4/3;filter:grayscale(1) contrast(1.15);transition:filter .8s;border:1px solid var(--ink)}
+.fig .ph::after{content:"";position:absolute;inset:0;background:radial-gradient(rgba(0,0,0,.28) 1px,transparent 1.5px) 0 0/4px 4px;mix-blend-mode:multiply;transition:opacity .8s}
+.fig .ph.color{filter:none}.fig .ph.color::after{opacity:0}
+.fig figcaption{font:italic 400 11.5px var(--f-body);color:var(--muted);padding:5px 0;border-bottom:1px solid var(--ink)}
+.stamp{position:absolute;right:8px;top:-22px;z-index:2;border:4px solid var(--red);color:var(--red);font:900 30px var(--f-disp);padding:2px 14px;border-radius:6px;transform:rotate(-14deg) scale(3);opacity:0;transition:transform .45s cubic-bezier(.3,1.6,.5,1) .5s,opacity .2s .5s;mix-blend-mode:multiply}
+.fig.in .stamp{transform:rotate(-14deg);opacity:.85}
+.cols{columns:2;column-gap:16px;column-rule:1px solid rgba(0,0,0,.35);font-size:13.5px;line-height:1.55;text-align:justify;hyphens:auto;margin-top:14px}
+.cols p{margin-bottom:8px}.cols p:first-child::first-letter{font:900 46px/.8 var(--f-disp);float:left;padding:4px 6px 0 0}
+.box{border:3px double var(--ink);padding:16px 14px;margin-top:22px;background:var(--card)}
+.box h3{font:900 22px var(--f-disp);text-transform:uppercase;text-align:center;border-bottom:1px solid var(--ink);padding-bottom:6px;margin-bottom:10px}
+.row{display:grid;grid-template-columns:78px 1fr;gap:10px;padding:8px 0;border-bottom:1px dotted var(--ink);font-size:13.5px}
+.row b{font:700 14px var(--f-disp);text-transform:uppercase}
+.two{display:grid;grid-template-columns:1fr 1.2fr;gap:12px}
+.two .box{margin-top:14px;padding:12px 10px;text-align:center;font-size:12.5px}.two h3{font-size:15px}
+.cd{gap:2px}.cd b{font:900 24px var(--f-disp)}.cd span{font-size:8px;letter-spacing:.08em}
+.tick{background:var(--ink);color:var(--bg);overflow:hidden;white-space:nowrap;font:500 12px var(--f-body);letter-spacing:.08em;padding:7px 0;margin-top:22px}
+.tick span{display:inline-block;padding-left:100%;animation:mq 22s linear infinite}
+@keyframes mq{to{transform:translateX(-100%)}}
+.bank{border:1px dashed var(--ink);background:transparent}.bank b{font:900 24px var(--f-disp)}
+.w{border:0;border-bottom:1px dotted var(--ink);background:transparent;padding:10px 0}
+.sec{font:900 26px var(--f-disp);text-transform:uppercase;text-align:center;margin:30px 0 4px}
+.foot{text-align:center;font:italic 400 12px var(--f-body);color:var(--muted);padding:18px 18px 0}
+</style></head>
+<body class="locked">
+<div class="cover"><div class="in"><div class="paper">
+ <div class="mast">Warta Bahagia</div><div class="rule" style="margin:8px 0"></div>
+ <span class="lbl">Edisi Khusus</span>
+ <h1>Kabar Bahagia Untuk Anda</h1>
+ <p style="font-size:12px">Disampaikan dengan hormat kepada:</p>
+ <p class="g guest">Tamu Undangan</p>
+ <button class="btn" type="button" data-open>Baca Selengkapnya</button>
+</div></div></div>
+<div class="app"><div class="wrap">
+ <div class="mast rv" data-rv="b">Warta Bahagia</div>
+ <div class="rule" style="margin-top:10px"></div>
+ <div class="meta"><span>Sabtu, 4 September 2027</span><span>Edisi Pernikahan</span><span>Gratis</span></div>
+ <div class="rule"></div>
+ <h1 class="hl rv">Dimas &amp; Putri Resmi Menikah!</h1>
+ <p class="sub rv">Setelah tiga tahun bersama, keduanya mantap melangkah ke pelaminan dan mengundang Anda menjadi saksi</p>
+ <figure class="fig rv" data-rv="n"><span class="stamp">SAH!</span>
+  <div class="ph" id="foto"><svg><use href="#c-pair"/></svg></div>
+  <figcaption>Dimas dan Putri saat sesi foto pranikah. <b>Ketuk foto untuk edisi berwarna.</b> (Foto: Dok. Keluarga)</figcaption></figure>
+ <div class="cols rv">
+  <p><b>SUMBAWA BESAR</b> — Kabar bahagia datang dari pasangan Dimas Prasetyo dan Putri Maharani. Keduanya akan melangsungkan pernikahan pada Sabtu, 4 September 2027.</p>
+  <p>Dimas adalah putra dari Bapak Suryadi dan Ibu Endang. Sementara Putri merupakan putri dari Bapak Hasan dan Ibu Nurhayati.</p>
+  <p>Pertemuan pertama mereka terjadi di sebuah acara kampus. “Awalnya cuma pinjam pulpen,” kenang Dimas sambil tertawa.</p>
+  <p>Lamaran berlangsung khidmat awal tahun ini, disaksikan keluarga besar kedua belah pihak.</p>
+  <p>Kedua mempelai berharap Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+ </div>
+ <div class="box rv"><h3>Jadwal Acara</h3>
+  <div class="row"><b>Akad</b><span>Sabtu, 4 Sept 2027 · 08.00 WITA<br>Masjid Agung Contoh, Jl. Anggrek No. 2</span></div>
+  <div class="row"><b>Resepsi</b><span>Sabtu, 4 Sept 2027 · 11.00 WITA – selesai<br>Gedung Serbaguna Contoh, Jl. Anggrek No. 15</span></div>
+  <p class="c" style="margin-top:12px"><a class="btn sm" data-map>Lihat Lokasi</a> <a class="btn ghost sm" data-cal>Simpan Tanggal</a></p></div>
+ <div class="two">
+  <div class="box rv" data-rv="l"><h3>Cuaca</h3><p style="font-size:30px;line-height:1">☼</p><p>Cerah berawan, berpeluang hujan air mata haru.</p></div>
+  <div class="box rv" data-rv="r"><h3>Hitung Mundur</h3><div class="cd" data-cd></div><p style="margin-top:6px">menuju hari bahagia</p></div>
+ </div>
+ <div class="tick"><span>KABAR TERKINI ◆ Tamu dimohon hadir tepat waktu ◆ Doa restu Anda sangat berarti bagi kedua mempelai ◆ Sampai jumpa di hari bahagia ◆</span></div>
+ <h2 class="sec rv">Iklan Baris</h2><p class="sub rv" style="font-size:14px">Tanda kasih untuk mempelai dapat dikirim melalui</p><div id="kado"></div>
+ <h2 class="sec rv">Surat Pembaca</h2><p class="sub rv" style="font-size:14px">Kirim ucapan dan kabar kehadiran Anda</p><div id="ucapan" class="rv" style="margin-top:16px"></div>
+ <div class="rule" style="margin-top:30px"></div>
+ <p class="foot">Diterbitkan oleh Keluarga Besar Kedua Mempelai.<br>Hak cinta dilindungi seumur hidup.</p>
+</div></div>
+<script src="art.js"></script><script src="core.js"></script>
+<script>
+Inv.init({slug:"koran",name:"Warta Bahagia",couple:["Dimas Prasetyo","Putri Maharani"],date:"2027-09-04T08:00:00+08:00",music:"piano",openDelay:1000,title:"Pernikahan Dimas & Putri",colors:["#1a1917","#B3261E","#d8d1bf"]});
+document.getElementById("foto").addEventListener("click",e=>{const c=e.currentTarget.classList.toggle("color");Inv.toast(c?"Edisi berwarna":"Edisi hitam putih");});
+Inv.gifts("#kado");Inv.wishes("#ucapan",{btn:"Kirim ke Redaksi",ph:"Tulis ucapan untuk mempelai"});
+</script>
+</body></html>

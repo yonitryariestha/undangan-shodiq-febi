@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bintang & Bulan · Tema Lampion</title><meta name="robots" content="noindex"><meta name="theme-color" content="#0B1026">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="core.css">
+<style>
+:root{--page:#060816;--bg:#0B1026;--ink:#F7EEDC;--muted:#a9a7c4;--acc:#FFC56B;--on-acc:#1a1238;--card:rgba(255,255,255,.07);--line:rgba(255,197,107,.35);--field:rgba(255,255,255,.07);--f-disp:"Italiana",serif;--f-body:"Jost",sans-serif;--gold:#FFC56B;
+ --a-hijab:#0d0b24;--a-hijab2:#0d0b24;--a-dress:#0d0b24;--a-suit:#0d0b24;--a-suit2:#0d0b24;--a-shirt:#0d0b24;--a-skin:#0d0b24;--a-hair:#0d0b24;--a-peci:#0d0b24;--a-gold:#0d0b24;--a-flower:#0d0b24;--a-leaf:#0d0b24;--ph:transparent}
+.app{background:linear-gradient(180deg,#0B1026,#1c1a4a 30%,#131238 60%,#0B1026)}
+.script{font-family:"Pinyon Script",cursive}
+.k{font:400 10.5px var(--f-body);letter-spacing:.4em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:var(--f-disp);font-weight:400;letter-spacing:.06em}
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;max-width:460px;left:50%;transform:translateX(-50%)}
+.app>section{z-index:1}
+.locked #stars{z-index:81}
+/* sampul: rasi bintang */
+.cover .in{background:radial-gradient(ellipse at 50% 100%,#4a2c6a,#1c1a4a 45%,#0B1026 80%);color:var(--ink);text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;transition:opacity 1s ease .6s,transform 1.6s ease}
+.opening .cover .in{opacity:0;transform:scale(1.5)}
+#con{width:230px;height:210px;overflow:visible;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#con line{stroke:var(--gold);stroke-width:1.2;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .5s ease;filter:drop-shadow(0 0 4px var(--gold))}
+#con line.on{stroke-dashoffset:0}
+#con circle{fill:#fff;opacity:.45;transition:.3s}
+#con circle.on{fill:var(--gold);opacity:1;filter:drop-shadow(0 0 6px var(--gold))}
+#con circle.nx{opacity:1;animation:pulse 1s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{50%{transform:scale(2.2)}}
+#con.done{animation:glow 1s ease}
+@keyframes glow{50%{filter:drop-shadow(0 0 18px var(--gold))}}
+.cover h1{font-size:38px;line-height:1.15;margin-top:8px}.cover h1 i{font:400 .7em "Pinyon Script";color:var(--gold)}
+.cover .g{font:500 19px var(--f-body);margin:2px 0 14px}.cover .btn.ghost{color:var(--ink);box-shadow:inset 0 0 0 1px rgba(247,238,220,.5)}
+/* pembuka */
+.hero{height:100svh;min-height:640px;text-align:center;padding-top:12vh;overflow:hidden;background:linear-gradient(180deg,transparent 40%,#4a2c6a 78%,#c66a5a 100%)}
+.moon{position:absolute;left:50%;bottom:16%;width:250px;height:250px;margin-left:-125px;border-radius:50%;background:radial-gradient(circle at 38% 34%,#fffbe8,#ffe2a6 60%,#f5c56b);box-shadow:0 0 90px rgba(255,214,140,.6);transform:translateY(calc(var(--p,.5)*-60px + 30px))}
+.moon::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 60% 30%,rgba(200,150,80,.25) 0 9%,transparent 10%),radial-gradient(circle at 30% 62%,rgba(200,150,80,.2) 0 12%,transparent 13%),radial-gradient(circle at 70% 70%,rgba(200,150,80,.18) 0 7%,transparent 8%)}
+.hill{position:absolute;left:-10%;right:-10%;bottom:-8%;height:26%;background:#0d0b24;border-radius:50% 50% 0 0/100% 100% 0 0}
+.hero .ph{position:absolute;left:50%;bottom:10%;width:170px;height:230px;margin-left:-85px}
+.hero h2{font-size:clamp(38px,11.5vw,50px);line-height:1.1}.hero h2 i{font:400 .8em "Pinyon Script";color:var(--gold)}
+.shoot{position:absolute;top:18%;left:-10%;width:120px;height:2px;background:linear-gradient(90deg,transparent,#fff);border-radius:2px;transform:rotate(18deg);opacity:0;animation:shoot 7s ease-in 2s infinite}
+@keyframes shoot{0%{opacity:0;translate:0 0}3%{opacity:1}12%{opacity:0;translate:110vw 34vw}100%{opacity:0;translate:110vw 34vw}}
+.tt{text-align:center}.tt .script{display:block;font-size:42px;line-height:1.1;color:var(--gold)}.tt .k{display:block;color:var(--ink);opacity:.8}
+.lead{max-width:330px;margin:12px auto 0;text-align:center;color:var(--muted)}
+.ph2{display:flex;justify-content:center;gap:9px;margin:0 auto 18px}
+.ph2 i{width:17px;height:17px;border-radius:50%;background:#fff3cf;box-shadow:inset var(--s,0) 0 0 0 #1c1a4a;opacity:.9}
+.glass{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px 20px;margin-top:18px;text-align:center;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+.duo .glass{padding:18px 8px;margin:0;min-width:0}.duo .ph{width:100px;height:100px;margin:0 auto 10px;border-radius:50%;--ph:radial-gradient(circle at 40% 35%,#fffbe8,#f5c56b)}
+.duo .glass h3{font-size:15px;line-height:1.3;letter-spacing:.02em;text-transform:none}.duo p{font-size:12.5px;color:var(--muted);line-height:1.5}
+.glass h3{font-size:26px;text-transform:uppercase}.glass b{display:block;font:500 12px var(--f-body);letter-spacing:.22em;color:var(--gold);margin:4px 0 8px}.glass p{font-size:14px;color:var(--muted)}
+.cd{margin-top:30px}.cd b{font-size:38px;color:var(--gold)}
+/* langit lampion */
+.sky{position:relative;height:440px;margin:20px -26px 0;overflow:hidden;background:linear-gradient(180deg,transparent,rgba(198,106,90,.25))}
+.lt{position:absolute;bottom:-90px;width:46px;cursor:pointer;animation:rise linear infinite;-webkit-tap-highlight-color:transparent}
+.lt svg{width:46px;height:62px;filter:drop-shadow(0 0 12px rgba(255,180,80,.8));animation:sway 3.5s ease-in-out infinite}
+.lt span{display:block;font-size:10px;text-align:center;color:var(--ink);opacity:.85;white-space:nowrap;margin-left:-20px;margin-right:-20px}
+@keyframes rise{to{transform:translateY(-560px)}}
+@keyframes sway{50%{transform:translateX(9px) rotate(4deg)}}
+.pop{position:absolute;left:8%;right:8%;top:16px;background:rgba(13,11,36,.92);border:1px solid var(--line);border-radius:16px;padding:14px 16px;z-index:5;opacity:0;transform:translateY(-10px);transition:.3s;pointer-events:none}
+.pop.show{opacity:1;transform:none}.pop b{color:var(--gold);font-weight:500}.pop p{font-size:14px}
+.bank,.w{backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.wform .wn,.wform textarea,.att span{color:var(--ink)}
+</style></head>
+<body class="locked">
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="lp" viewBox="0 0 46 62"><path d="M8 6h30l5 34q-4 12-20 12T3 40z" fill="#FFB65C"/><path d="M8 6h30l2 14H6z" fill="#FFD48A"/><ellipse cx="23" cy="40" rx="11" ry="9" fill="#FFF1C4" opacity=".9"/><path d="M15 52h16l-3 8H18z" fill="#c9762c"/></symbol></defs></svg>
+<canvas id="stars"></canvas>
+<div class="cover"><div class="in">
+ <p class="k" id="hint">Ketuk langit untuk menyalakan bintang</p>
+ <svg id="con" viewBox="0 0 230 210"></svg>
+ <p class="script" style="font-size:26px;color:var(--gold)">The Wedding of</p>
+ <h1>Bintang <i>&amp;</i> Bulan</h1>
+ <p class="k" style="margin-top:16px;color:var(--muted)">Kepada Yth.</p><p class="g guest">Tamu Undangan</p>
+ <button class="btn ghost sm" type="button" data-open>Buka Undangan</button>
+</div></div>
+<div class="app">
+ <section class="hero" data-prog>
+  <p class="script rv" style="font-size:28px;color:var(--gold)">The Wedding of</p><h2 class="rv">Bintang <i>&amp;</i> Bulan</h2><p class="k rv" style="margin-top:12px">Sabtu · 16 September 2028</p>
+  <div class="shoot"></div><div class="moon"></div><div class="hill"></div>
+  <div class="ph"><svg><use href="#c-back"/></svg></div>
+ </section>
+ <section class="pad">
+  <div class="ph2 rv"><i style="--s:17px"></i><i style="--s:10px"></i><i style="--s:5px"></i><i></i><i style="--s:-5px"></i><i style="--s:-10px"></i><i style="--s:-17px"></i></div>
+  <div class="tt rv"><span class="script">Mempelai</span><span class="k">Di bawah langit yang sama</span></div>
+  <p class="lead rv">Dengan memohon rahmat Tuhan Yang Maha Esa, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di malam bahagia kami.</p>
+  <div class="duo" style="margin-top:22px">
+   <div class="glass rv" data-rv="l"><div class="ph" data-lb><svg><use href="#c-groom"/></svg></div><h3>Bintang Mahardika</h3><p>Putra Bapak Surya<br>&amp; Ibu Kartika</p></div>
+   <div class="glass rv d2" data-rv="r"><div class="ph" data-lb><svg><use href="#c-bride"/></svg></div><h3>Bulan Purnamasari</h3><p>Putri Bapak Chandra<br>&amp; Ibu Wulan</p></div>
+  </div>
+ </section>
+ <section class="pad" style="padding-top:10px">
+  <div class="tt rv"><span class="script">Malam yang Dinanti</span><span class="k">Rangkaian Acara</span></div>
+  <div class="glass rv"><h3>Akad Nikah</h3><b>16.00 WITA</b><p>Sabtu, 16 September 2028<br>Taman Langit Contoh, Jl. Bougenville No. 2</p></div>
+  <div class="glass rv"><h3>Resepsi Malam</h3><b>19.00 WITA – SELESAI</b><p>Sabtu, 16 September 2028<br>Taman Langit Contoh, Jl. Bougenville No. 2</p><p style="margin-top:14px"><a class="btn sm" data-map>Lihat Lokasi</a> <a class="btn ghost sm" data-cal>Kalender</a></p></div>
+  <div class="cd rv" data-cd></div>
+ </section>
+ <section class="pad" style="padding-top:10px;overflow:hidden">
+  <div class="tt rv"><span class="script">Terbangkan Lampion</span><span class="k">Ucapan &amp; Kehadiran</span></div>
+  <p class="lead rv">Tulis doa Anda, lalu terbangkan sebagai lampion. Ketuk lampion mana saja untuk membaca doa tamu lain.</p>
+  <div class="sky" id="sky"><div class="pop" id="pop"><b></b><p></p></div></div>
+  <div class="glass rv" style="text-align:left"><div id="ucapan"></div></div>
+ </section>
+ <section class="pad" style="padding-top:10px"><div class="tt rv"><span class="script">Amplop Digital</span><span class="k">Tanda Kasih</span></div><div id="kado" style="margin-top:14px"></div></section>
+ <section class="pad" style="text-align:center;padding-bottom:90px"><div class="ph2 rv"><i style="--s:17px"></i><i style="--s:10px"></i><i style="--s:5px"></i><i></i><i style="--s:-5px"></i><i style="--s:-10px"></i><i style="--s:-17px"></i></div><div class="tt rv"><span class="script" style="font-size:54px">Terima Kasih</span></div><p class="lead rv">Semoga doa-doa baik Anda terbang setinggi lampion malam ini.</p><p class="rv" style="font:400 26px var(--f-disp);letter-spacing:.1em;margin-top:18px">BINTANG &amp; BULAN</p></section>
+</div>
+<script src="art.js"></script><script src="core.js"></script>
+<script>
+/* rasi bintang berbentuk hati di sampul */
+(function(){const P=[[115,196],[38,116],[26,62],[70,26],[115,62],[160,26],[204,62],[192,116]],s=document.getElementById("con"),NS="http://www.w3.org/2000/svg";let n=0;
+ const mk=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);s.appendChild(e);return e;};
+ const L=P.map((p,i)=>{const q=P[(i+1)%P.length];return mk("line",{x1:p[0],y1:p[1],x2:q[0],y2:q[1],pathLength:1});});
+ const C=P.map(p=>mk("circle",{cx:p[0],cy:p[1],r:3.2}));C[0].classList.add("nx");
+ const tap=()=>{if(n>=P.length)return;C[n].classList.remove("nx");C[n].classList.add("on");if(n>0)L[n-1].classList.add("on");n++;
+  if(n<P.length)C[n].classList.add("nx");else{L[n-1].classList.add("on");s.classList.add("done");document.getElementById("hint").textContent="Rasi bintang menyala";setTimeout(()=>Inv.open(),900);}};
+ s.addEventListener("click",tap);document.querySelector(".cover .in").addEventListener("click",e=>{if(!e.target.closest("button,#con"))tap();});})();
+Inv.init({slug:"lampion",name:"Lampion",couple:["Bintang Mahardika","Bulan Purnamasari"],date:"2028-09-16T16:00:00+08:00",music:"musicbox",openDelay:1600,title:"Pernikahan Bintang & Bulan",colors:["#FFC56B","#fff","#FFB65C"]});
+Inv.fx("#stars",{type:"spark",colors:["#fff","#ffe9b8","#cfd6ff"],n:46,size:7,speed:.05});
+/* lampion ucapan */
+const sky=document.getElementById("sky"),pop=document.getElementById("pop");let pt=null;
+function lantern(w,now){const d=Inv.el("div","lt",'<svg><use href="#lp"/></svg><span>'+Inv.esc(w.n.split(" ")[0])+'</span>');const dur=16+Math.random()*10;d.style.left=(6+Math.random()*78)+"%";d.style.animationDuration=dur+"s";d.style.animationDelay=(now?0:-Math.random()*dur)+"s";
+ d.addEventListener("click",()=>{pop.firstElementChild.textContent=w.n+(w.h?" · hadir":" · tidak hadir");pop.lastElementChild.textContent=w.t;pop.classList.add("show");clearTimeout(pt);pt=setTimeout(()=>pop.classList.remove("show"),4200);});sky.appendChild(d);}
+const W=Inv.wishes("#ucapan",{btn:"Terbangkan Lampion",noList:true,onSend(w){lantern(w,true);sky.scrollIntoView({behavior:"smooth",block:"center"});},
+ seed:[{n:"Rina & Suami",h:1,t:"Barakallah! Semoga menjadi keluarga yang sakinah, mawaddah, warahmah."},{n:"Budi Santoso",h:1,t:"Selamat menempuh hidup baru. Sampai jumpa di hari bahagia!"},{n:"Tante Yuli",h:0,t:"Mohon maaf belum bisa hadir. Doa terbaik untuk kalian berdua."},{n:"Dimas",h:1,t:"Semoga langgeng sampai kakek nenek!"},{n:"Sari",h:1,t:"Bahagia selalu ya kalian berdua."},{n:"Pak Hadi",h:1,t:"Semoga menjadi keluarga yang penuh berkah."}]});
+W.all().slice(0,9).forEach(w=>lantern(w));
+Inv.gifts("#kado");
+</script>
+</body></html>
